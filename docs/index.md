@@ -27,7 +27,7 @@ Plantilla digital para documentar, interpretar y comunicar el trabajo práctico 
 
 | Campo | Registro |
 |---|---|
-| Nombre y apellidos | **[Escribe aquí]** |
+| Nombre y apellidos | **Miriam García Fernández** |
 | Grupo | **[Escribe aquí]** |
 | Módulo profesional | **[Escribe aquí]** |
 | Curso académico | **[2026–2027]** |
