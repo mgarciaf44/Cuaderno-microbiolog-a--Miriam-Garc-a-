@@ -28,12 +28,12 @@ Plantilla digital para documentar, interpretar y comunicar el trabajo práctico 
 | Campo | Registro |
 |---|---|
 | Nombre y apellidos | **Miriam García Fernández** |
-| Grupo | **[Escribe aquí]** |
-| Módulo profesional | **[Escribe aquí]** |
+| Grupo | **2º** |
+| Módulo profesional | **Laboratorio clínico y biomédico** |
 | Curso académico | **[2026–2027]** |
-| Centro educativo | **[Escribe aquí]** |
-| Profesor/a | **[Escribe aquí]** |
-| Fecha de inicio | **[dd/mm/aaaa]** |
+| Centro educativo | **Ies Saenz de Buruaga** |
+| Profesor/a | **ANtonio José Paredes de la Sal** |
+| Fecha de inicio | **17/09/2026** |
 
 ## Cómo utilizar este cuaderno
 
