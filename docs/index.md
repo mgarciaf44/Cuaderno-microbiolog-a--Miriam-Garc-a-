@@ -32,7 +32,7 @@ Plantilla digital para documentar, interpretar y comunicar el trabajo práctico 
 | Módulo profesional | **Laboratorio clínico y biomédico** |
 | Curso académico | **[2026–2027]** |
 | Centro educativo | **Ies Saenz de Buruaga** |
-| Profesor/a | **ANtonio José Paredes de la Sal** |
+| Profesor/a | **Antonio José Paredes de la Sal** |
 | Fecha de inicio | **17/09/2026** |
 
 ## Cómo utilizar este cuaderno
