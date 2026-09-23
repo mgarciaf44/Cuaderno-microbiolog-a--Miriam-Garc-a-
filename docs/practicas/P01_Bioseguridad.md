@@ -119,14 +119,14 @@ Esta práctica convierte la bioseguridad en un desempeño previo obligatorio, no
 
 ## 6. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja o equipo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Simulación con material limpio / material real con autorización / actividad documental / otra; descríbela]
-- **Tipo de muestra o simulante utilizado:** [Describe el material seguro; no incluyas datos personales ni identificadores clínicos]
-- **Código o identificación de la muestra:** [Completa sin datos personales]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha real de realización:** 23/09/2026
+- **Grupo:** LCB2
+- **Pareja o equipo, si procede:** Equipo (Cristina, Paula, Rebeca,Diego y Miriam)
+- **Rol o tarea principal que realizaste:** Técnico de laboratorio que recibe una muestra para analizar 
+- **Modalidad realmente realizada:** Simulación con material limpio
+- **Tipo de muestra o simulante utilizado:** Muestra de agua estancada sin riesgo biológico
+- **Código o identificación de la muestra:** 38º 40'58.2"N 6º24'00.8"W
 
 ## 7. Preparación del puesto y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
