@@ -118,9 +118,9 @@ Etiqueta/ficha del BHI → cálculo para 50 mL → pesada y reconstitución con 
 - **Fecha real de realización:** 07/10/2026
 - **Grupo:** 2ºLCB
 - **Equipo de trabajo, si procede:** Grupo: Paula Escobar Parra, Ariadna Seguro Ruiz, Diego Pacheco Calderón, Rebeca Bicho Piriz y Miriam García Fernández
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Preparación completa supervisada / preparación sin autoclave / demostración de esterilización / análisis documental / otra; descríbela]
-- **Medio preparado:** Caldo BHI; [indica fabricante, referencia y lote]
+- **Rol o tarea principal que realizaste:** Realicé la limpieza previa de los tubos, realicé la pesada del BHI y he realizado la dispensión de los 8ml
+- **Modalidad realmente realizada:** Preparación completa supervisada
+- **Medio preparado:** Caldo BHI; Fabricante: Laboratorios Conda  Lote: 608301
 - **Preparación prevista por grupo:** 50 mL según la etiqueta/ficha; seis tubos de 8 mL antes de esterilizar.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
@@ -131,9 +131,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental |tubos de vidrio, probeta, vidrio de reloj, espátula, tapoenes, pipeta graduada con pera, pipetas pasteur, |
+| Equipos | Balanza y autoclave |
+| Reactivos/materiales |  medio de cultivo BHI BROTH, papel de aluminio, agua destilada |
 
 | Residuo previsto | Tipo |
 |---|---|
