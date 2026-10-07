@@ -114,10 +114,10 @@ Etiqueta/ficha del BHI → cálculo para 50 mL → pesada y reconstitución con 
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Equipo de trabajo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha real de realización:** 07/10/2026
+- **Grupo:** 2ºLCB
+- **Equipo de trabajo, si procede:** Grupo: Paula Escobar Parra, Ariadna Seguro Ruiz y Miriam García Fernández
 - **Rol o tarea principal que realizaste:** [Describe tu participación]
 - **Modalidad realmente realizada:** [Preparación completa supervisada / preparación sin autoclave / demostración de esterilización / análisis documental / otra; descríbela]
 - **Medio preparado:** Caldo BHI; [indica fabricante, referencia y lote]
