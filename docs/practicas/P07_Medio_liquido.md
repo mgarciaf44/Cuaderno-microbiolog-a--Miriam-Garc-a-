@@ -147,9 +147,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Copia la dosis del BHI y su fuente; calcula la masa para 50 mL, registra la masa pesada y comprueba 6 × 8 = 48 mL y el margen de 2 mL] |
-| Configuración de equipos (si procede) | [Identifica balanza y material de dispensación; registra autoclave, ciclo, temperatura, tiempo y controles reales, o indica qué procede de demostración/documentación] |
-| Características del producto o resultado final | [Indica número de tubos, volumen dispensado por tubo, aspecto del BHI, integridad y etiquetas; sobrante/pérdidas observados, origen de la evidencia y estado de los controles] |
+| Cálculos (si procede) | Este es el cálculo de la práctica **m (g) = C (g/L) × 0,050 L**, y sabiendo que la concentración del reactivo BHI es 37g/l , la masa del BHI que debemos pesar en la baanza para realizar una disolución en 5o ml (0,05L) es de **1,85g** y al utilizar 6 tubos trasvansando 8ml de la disolución comporbamos que queda uun margen de 2ml sin utilizar (6 * 8= 48 mL) |
+| Configuración de equipos (si procede) | La balanza se ha tarado antes de realizar el pesado y se ha utilizado una pipeta de vidrio graduada de 10 ml con prepipeta de pera; el autoclave se ha programado 15 min a 121ºC, que se corresponde con el programa 4 ya creado en el autoclave del laboratorio |
+| Características del producto o resultado final | Se han realizado 6 tubos en el que se dispensó 8ml en cada uno, al realizar la disolución de caldo de BHI se observa un líquido de color orce/marrón claro con olor característico, además, en todo momento se realizó según la etiqueta del fabricante y lo que este indicaba; como se esperabade la práctica han sobrado 2ml de caldo de BHI, observado por todo el equipo al succionar el sobrante coon la pipetade vidrio. Todos los controles fueron óptimos |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -163,9 +163,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 1. Masa pesada y envase del BHI; documenta la dosis y el lote sin mostrar datos personales.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
-- **Autoría y modalidad:** [Propia / compartida con el grupo / demostración / documental; especifica.]
-
+- **Pie del alumnado:** 
+- **Autoría y modalidad:** Compartida con el grupo
 ### Imagen 2 — Disolución del lote de 50 mL
 
 - **Archivo previsto:** `../assets/P07/disolucion_homogeneizacion_o_dispensacion_02.jpg`
