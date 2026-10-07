@@ -117,7 +117,7 @@ Etiqueta/ficha del BHI → cálculo para 50 mL → pesada y reconstitución con 
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha real de realización:** 07/10/2026
 - **Grupo:** 2ºLCB
-- **Equipo de trabajo, si procede:** Grupo: Paula Escobar Parra, Ariadna Seguro Ruiz y Miriam García Fernández
+- **Equipo de trabajo, si procede:** Grupo: Paula Escobar Parra, Ariadna Seguro Ruiz, Diego Pacheco Calderón, Rebeca Bicho Piriz y Miriam García Fernández
 - **Rol o tarea principal que realizaste:** [Describe tu participación]
 - **Modalidad realmente realizada:** [Preparación completa supervisada / preparación sin autoclave / demostración de esterilización / análisis documental / otra; descríbela]
 - **Medio preparado:** Caldo BHI; [indica fabricante, referencia y lote]
