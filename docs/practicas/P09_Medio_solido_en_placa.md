@@ -195,7 +195,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+|No se detectó ningua incidencia |Nada | Medida correcta aplicada | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -207,7 +207,7 @@ Interpreta si las placas obtenidas cumplen los criterios de fórmula, gelificaci
 
 ¿En qué medida el procedimiento y el medio obtenido permiten considerar alcanzado el objetivo de preparar 125 mL de Agar nutritivo en placa? Justifica tu valoración relacionándola con el resultado y señala cualquier limitación que condicione su uso.
 
-[Escribe aquí tu conclusión.]
+En conclusión, hemos conseguido preparar el agar nutritivo y echarlo en las placas Petri, cumpliendo el objetivo de la práctica. Ya que se ha solidificado correctamente para su posterior uso, crecer microorganismos. Como limitación, podemos decir que aunque el Agar se haya solidificado bien, no podemos asegurar que esté libre de contaminación.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
