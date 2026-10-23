@@ -148,11 +148,11 @@ Describe brevemente cómo estaba organizado el puesto, qué señalización obser
 
 | Elemento | ¿Se utilizó? | Justificación técnica |
 |---|---|---|
-| Bata u otra prenda de protección | [Sí / No / No aplicaba] | [Completa] |
-| Guantes | [Sí / No / No aplicaba] | [Completa] |
-| Protección ocular o facial | [Sí / No / No aplicaba] | [Completa] |
-| Higiene de manos | [Describe cuándo y cómo] | [Completa] |
-| Otra barrera o medida | [Completa] | [Completa] |
+| Bata u otra prenda de protección | Si | [Completa] |
+| Guantes | Si| [Completa] |
+| Protección ocular o facial | No | [Completa] |
+| Higiene de manos | Si, antes y después del procedimiento | [Completa] |
+| Otra barrera o medida | no | [Completa] |
 
 ## 9. Controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
