@@ -220,19 +220,21 @@ Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepc
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+|No se detectaron incidencias |  | | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los resultados de la práctica. Relaciona el análisis de la zona, la recepción de la muestra, el EPI seleccionado, la respuesta al derrame y el procesamiento de residuos. Justifica tus decisiones con el PNT del centro o, si no existe, con el manual de la OMS enlazado en el apartado 4.
 
-[Escribe aquí tu interpretación técnica.]
+La práctica demuestra que es importante analizar la zona de trabajo, comprobar la identificación y el estado de la muestra, seleccionar el EPI adecuado y actuar correctamente ante un derrame. Los residuos deben separarse y eliminarse de forma segura, siguiendo el PNT del centro o las recomendaciones de la OMS. Finalmente, se registra todo lo realizado para garantizar la seguridad y la trazabilidad.
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de la práctica y qué evidencias concretas lo demuestran. Menciona también alguna limitación de la simulación o de la actividad realizada.
 
-[Escribe aquí tu conclusión.]
+Sí, alcancé el objetivo de la práctica, ya que pude identificar los riesgos de la zona, comprobar la documentación y el estado de la muestra, seleccionar el EPI adecuado y establecer cómo actuar ante un derrame y gestionar los residuos. Como evidencias, destacan las decisiones tomadas y el registro de las actuaciones. Una limitación es que se utilizó una muestra simulada, por lo que no se reprodujeron todos los riesgos de una muestra biológica real.
+
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -240,19 +242,22 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué comprobación de la recepción o del derrame consideraste más crítica para evitar una exposición o contaminación, y cómo verificaste que se realizó correctamente?
 
-   [Respuesta del alumnado]
+  La comprobación más crítica fue verificar la integridad y el cierre del recipiente de la muestra para evitar fugas y contaminación. Lo comprobé mediante una inspección visual del envase y la revisión de su identificación y documentación. En caso de derrame, es fundamental señalizar la zona y verificar que se ha descontaminado correctamente.
+
 
 2. **Interpretación:** Ante el derrame simulado, ¿qué indicios utilizaste para decidir la contención, la descontaminación y el circuito de residuos? Explica por qué descartaste otras opciones.
 
-   [Respuesta del alumnado]
+  Me basé en la cantidad de líquido derramado, la zona afectada y el riesgo de salpicaduras para decidir cómo contenerlo y descontaminarlo. Elegí el EPI adecuado y deposité los materiales utilizados en el circuito de residuos correspondiente. Descarté limpiar sin protección o eliminar los residuos por la basura común, porque podría provocar contaminación y exposición accidental.
+
 
 3. **Conclusiones:** ¿Qué evidencia demuestra con mayor claridad que la muestra fue recibida, procesada o eliminada de forma segura y trazable? Justifica la elección.
 
-   [Respuesta del alumnado]
+   La evidencia más clara es el registro de trazabilidad, donde constan la identificación de la muestra, su estado al recibirla, las decisiones tomadas y la gestión final de los residuos. Esto permite comprobar que se siguió el procedimiento  y que cada actuación quedó registrada, garantizando la seguridad y el control del proceso.
 
 4. **Aprendizaje y transferencia:** ¿Qué hábito concreto aplicarás en las próximas prácticas de microbiología y cómo ayudará a prevenir errores o riesgos reales?
 
-   [Respuesta del alumnado]
+ En las próximas prácticas de microbiología, revisaré siempre la identificación y el estado de las muestras antes de manipularlas y comprobaré que llevo el EPI adecuado. Este hábito ayudará a prevenir errores de identificación, contaminación cruzada y posibles exposiciones a agentes biológicos.
+
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
