@@ -198,22 +198,22 @@ Las evidencias demuestran que soy capaz de evaluar una muestra, decidir si debe 
 
 - **Pie de figura:** En esta imagen se muestra un esquema de las muestras y de su posterior eliminación
 - **Origen y autorización:** Esquema propio, pero fotos tomadas por compañeras
-- **Relación con el procedimiento:** Parte del procedimiento 
+- **Relación con el procedimiento:** Dentro del procedimiento 2 los puntos los cuáles nos va indicando como tenemos que actuar ante un derrame
 
 ### Imagen 4 — Simulación del derrame y respuesta inicial
 
 ![Simulación del derrame y respuesta inicial](../assets/P01/simulacion_de_derrame_04.jpg)
 
-- **Pie de foto:** [Qué se observa: señalización, contención, absorbente o aplicación del desinfectante]
-- **Medida crítica demostrada:** [Explica qué riesgo se controla]
+- **Pie de foto:** En la imagen se observa el derrame y como lo hemos retirado
+- **Medida crítica demostrada:** Realizando una correcta eliminación controlamos el riesgo de contaminación o salpicaduras
 - **Momento del procedimiento:** [Completa]
 
 ### Imagen 5 — Procesamiento y eliminación correcta de la muestra
 
 ![Procesamiento y eliminación correcta de la muestra](../assets/P01/procesamiento_y_eliminacion_de_la_muestra_05.jpg)
 
-- **Pie de foto:** [Qué residuo se procesa, en qué recipiente se deposita y qué tratamiento se aplica]
-- **Ruta autorizada:** [Completa según el protocolo del centro]
+- **Pie de foto:** Eliminicación en este caso del papel con el cuál hemos limpiado el derrame de agua estancada
+- **Ruta autorizada:** Al ser un residuo 
 - **Relación con la trazabilidad:** [Explica qué registro o decisión respalda]
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
