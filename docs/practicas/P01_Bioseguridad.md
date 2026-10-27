@@ -264,14 +264,14 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P01` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 27/10/26 |
 | UD / RA / CE | `UD1 / RA01 / CE01.a–CE01.i` |
-| Agrupamiento | [Individual / pareja / equipo; especifica] |
-| Materiales o lotes relevantes | [Completa o escribe “No aplicaba”] |
+| Agrupamiento | Equipo: Rebeca, Diego, Cristina, Ariadna y Paula  |
+| Materiales o lotes relevantes | Bote con agua estancada   |
 | Controles | [Resume o enlaza al apartado 9] |
 | Resultado | [Resume o enlaza al apartado 9.2] |
 | Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | controles(## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]) |
+| Incidencias y acciones correctoras | apartado 11|
 | Ruta de residuos aplicada | [Completa]
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
