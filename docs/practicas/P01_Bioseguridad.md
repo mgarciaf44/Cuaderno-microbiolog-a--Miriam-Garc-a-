@@ -149,8 +149,7 @@ En el puesto observamos un espacio en la mesa con nuestro porpio grifo, un conte
 | Elemento | ¿Se utilizó? | Justificación técnica |
 |---|---|---|
 | Bata u otra prenda de protección | Si | Para proteger nuestro cuerpo ante posibles salpicaduras |
-| Guantes | Si| 
-Proteger nuestras manos ante la muestra que estemos trabajando y que no llegue a nuestra piel|
+| Guantes | Si| Proteger nuestras manos ante la muestra que estemos trabajando y que no llegue a nuestra piel|
 | Protección ocular o facial | No | No hemos trabajado con una muestra que suponga un daño ocular grave |
 | Higiene de manos | Si, antes y después del procedimiento | Es necesaria para mantener todas las condiciones de higiene adecuada |
 
