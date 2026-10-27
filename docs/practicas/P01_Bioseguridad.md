@@ -140,9 +140,9 @@ En el puesto observamos un espacio en la mesa con nuestro porpio grifo, un conte
 
 | Riesgo o fuente de contaminación | Consecuencia posible | Medida preventiva seleccionada |
 |---|---|---|
-| [Completa] | [Completa] | [Completa] |
-| [Completa] | [Completa] | [Completa] |
-| [Completa] | [Completa] | [Completa] |
+| No hay kit de derrames | No poder actuar correctamente ante un derrame ya que no contamos con los materiales necesarios  | Tener un kit de derrame preparado antes de iniciar una práctica en la que se corra ese riesgo |
+| No hay sitio de recepción de muestras | Puede haber pérdidas de muestras, que no se reciban correctamente | Señalizar un lugar dónde se recogan todas las muestras con las que vamos a trabajar |
+|No hay espacio suficiente en las mesas| Choques entre compañeros, caída del instrumental, derrames... | Trabajar con más espacio aunque sea por grupos o trabajar por turnos y si no es posible intentar respetar el espacio del compañero y trabajar de forma ordenada y con cuidado |
 
 ### 7.3 EPI y barreras seleccionados
 
