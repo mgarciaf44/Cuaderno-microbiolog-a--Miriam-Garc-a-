@@ -214,7 +214,7 @@ Las evidencias demuestran que soy capaz de evaluar una muestra, decidir si debe 
 
 - **Pie de foto:** Eliminicación en este caso del papel con el cuál hemos limpiado el derrame de agua estancada
 - **Ruta autorizada:** Al ser un residuo no biológigo se desecha al cubo de basura normal que tenemos en el laboratorio 
-- **Relación con la trazabilidad:** [Explica qué registro o decisión respalda]
+- **Relación con la trazabilidad:** El registro de la incidencia y la decisión de eliminar la muestra de forma segura, dejando constancia de todo el proceso.
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
