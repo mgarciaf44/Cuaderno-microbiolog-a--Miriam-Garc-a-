@@ -272,7 +272,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Controles | [Resume o enlaza al apartado 9] |
 | Resultado | [Resume o enlaza al apartado 9.2] |
 | Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
+| Incidencias y acciones correctoras | controles(## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]) |
 | Ruta de residuos aplicada | [Completa]
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
