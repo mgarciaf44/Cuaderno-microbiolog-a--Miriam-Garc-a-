@@ -181,24 +181,24 @@ Las evidencias demuestran que soy capaz de evaluar una muestra, decidir si debe 
 
 ![Preparación o selección de EPI](../assets/P01/preparacion_o_seleccion_de_epi_01.jpg)
 
-- **Pie de foto:** [En esta foto se observa los EPIS utilizados para esta práctica]
-- **Autoría y origen:** [Propia]
-- **Momento del procedimiento:**[Esta foto corresponde a la primera parte del procedimiento, dónde nos colocamos los EPIS al inicio de la práctica]
+- **Pie de foto:** En esta foto se observa los EPIS utilizados para esta práctica
+- **Autoría y origen:** Propia
+- **Momento del procedimiento:**Esta foto corresponde a la primera parte del procedimiento, dónde nos colocamos los EPIS al inicio de la práctica
 ### Imagen 2 — Recepción correcta de la muestra
 
 ![Recepción correcta de la muestra](../assets/P01/recepcion_correcta_de_la_muestra_02.jpg)
 
-- **Pie de foto:** [Qué se observa: documentación, identificación, integridad, recipiente secundario o zona de recepción]
-- **Comprobación técnica asociada:** [Explica por qué la recepción es conforme o por qué la muestra se aislaría]
-- **Momento del procedimiento:** [Completa]
+- **Pie de foto:** En esta imagen se observa la recepción de la muestra, y su correcta identificación
+- **Comprobación técnica asociada:** Es conforme porque la muestra no es un residuo peligroso y no hay que seguir protocolos estrictos
+- **Momento del procedimiento:** Recepción de la muestra en el laboratorio
 
 ### Imagen 3 — Workflow o ciclo habitual de una muestra
 
 ![Workflow o ciclo habitual de una muestra](../assets/P01/workflow_del_ciclo_de_la_muestra_03.jpg)
 
-- **Pie de figura:** [Describe las fases representadas: recepción, identificación, procesamiento, almacenamiento o eliminación]
-- **Origen y autorización:** [Esquema propio / material docente autorizado / otra fuente; indica cuál]
-- **Relación con el procedimiento:** [Explica qué fase de la práctica se conecta con el ciclo]
+- **Pie de figura:** En esta imagen se muestra un esquema de las muestras y de su posterior eliminación
+- **Origen y autorización:** Esquema propio, pero fotos tomadas por compañeras
+- **Relación con el procedimiento:** Parte del procedimiento 
 
 ### Imagen 4 — Simulación del derrame y respuesta inicial
 
