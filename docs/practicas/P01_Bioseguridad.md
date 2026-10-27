@@ -213,7 +213,7 @@ Las evidencias demuestran que soy capaz de evaluar una muestra, decidir si debe 
 ![Procesamiento y eliminación correcta de la muestra](../assets/P01/procesamiento_y_eliminacion_de_la_muestra_05.jpg)
 
 - **Pie de foto:** Eliminicación en este caso del papel con el cuál hemos limpiado el derrame de agua estancada
-- **Ruta autorizada:** Al ser un residuo 
+- **Ruta autorizada:** Al ser un residuo no biológigo se desecha al cubo de basura normal que tenemos en el laboratorio 
 - **Relación con la trazabilidad:** [Explica qué registro o decisión respalda]
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
