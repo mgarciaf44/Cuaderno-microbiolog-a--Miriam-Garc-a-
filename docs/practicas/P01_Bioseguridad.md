@@ -181,10 +181,9 @@ Las evidencias demuestran que soy capaz de evaluar una muestra, decidir si debe 
 
 ![Preparación o selección de EPI](../assets/P01/preparacion_o_seleccion_de_epi_01.jpg)
 
-- **Pie de foto:** [Qué se observa y qué medida preventiva demuestra]
-- **Autoría y origen:** [Propia / compartida con tu pareja / material docente autorizado]
-- **Momento del procedimiento:** [Completa]
-
+- **Pie de foto:** [En esta foto se observa los EPIS utilizados para esta práctica]
+- **Autoría y origen:** [Propia]
+- **Momento del procedimiento:**[Esta foto corresponde a la primera parte del procedimiento, dónde nos colocamos los EPIS al inicio de la práctica]
 ### Imagen 2 — Recepción correcta de la muestra
 
 ![Recepción correcta de la muestra](../assets/P01/recepcion_correcta_de_la_muestra_02.jpg)
