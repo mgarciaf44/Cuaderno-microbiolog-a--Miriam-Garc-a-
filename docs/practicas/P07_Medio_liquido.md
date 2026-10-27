@@ -227,7 +227,7 @@ Interpreta si el lote de BHI cumple la dosis de su ficha, la preparación de 50 
 
 ¿El resultado obtenido y el procedimiento realizado cumplen el objetivo de obtener un medio de cultivo listo para la inoculación y el cultivo de bacterias? Justifica brevemente tu conclusión.
 
-[Escribe aquí tu conclusión.]
+Sí, el resultado obtenido y el procedimiento realizado cumplen el objetivo, ya que se ha preparado correctamente el medio de cultivo BHI, quedando listo para su posterior inoculación y crecimiento de bacterias. El medio presenta un aspecto adecuado, sin alteraciones visibles, por lo que puede utilizarse para el cultivo bacteriano.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
