@@ -134,7 +134,7 @@ Esta práctica convierte la bioseguridad en un desempeño previo obligatorio, no
 
 Describe brevemente cómo estaba organizado el puesto, qué señalización observaste y qué elementos consideraste relevantes para trabajar con seguridad.
 
-[Escribe aquí tu observación inicial.]
+En el puesto observamos un espacio en la mesa con nuestro porpio grifo, un contenedor amarillo para objetos cortantes o punzantes, agua destilada y un bote con desinfectante para limpiar el puesto al final y por si se derrama algo de forma puntual. Y en una primera vista no observo nada relevante que nos ayude a trabajar con seguridad.
 
 ### 7.2 Riesgos identificados
 
