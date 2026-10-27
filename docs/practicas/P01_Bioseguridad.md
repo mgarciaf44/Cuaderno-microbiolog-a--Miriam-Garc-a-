@@ -170,7 +170,8 @@ En el puesto observamos un espacio en la mesa con nuestro porpio grifo, un conte
 
 Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepción, aceptar o aislar una muestra, responder a un derrame, gestionar residuos y documentar una actuación segura.
 
-[Escribe aquí el resultado principal.]
+Las evidencias demuestran que soy capaz de evaluar una muestra, decidir si debe aceptarse o aislarse, actuar de forma segura ante un derrame en este caso de agua estancada, gestionar los residuos correctamente y documentar todo el proceso para garantizar la seguridad y la trazabilidad.
+
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
