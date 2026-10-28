@@ -124,11 +124,11 @@ Esta alternativa resulta útil si se quiere reservar parte del liófilo seco par
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha real de realización:** 28/10/26
 - **Grupo:** Grupo 3
-- **Pareja o equipo, si procede:** Grupo: Ariadna, Paula y Miriam 
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
+- **Pareja o equipo, si procede:** Grupo: Ariadna, Paula, Rebeca, Diego y Miriam
+- **Rol o tarea principal que realizaste:** Preparación del material 
 - **Modalidad y ruta realmente realizadas:** Ejecución real supervisada
-- **Referencia de vial, registro o caso docente:** [Completa con el código autorizado; no incluyas datos sensibles]
-- **Responsable que autorizó y supervisó la ejecución:** [Completa]
+- **Referencia de vial, registro o caso docente:** Código autorizado, registro con el nombre de la cepa de la bacteria y G3
+- **Responsable que autorizó y supervisó la ejecución:** Antonio
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
