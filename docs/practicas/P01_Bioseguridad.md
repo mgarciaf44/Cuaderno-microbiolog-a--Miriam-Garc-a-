@@ -206,7 +206,7 @@ Las evidencias demuestran que soy capaz de evaluar una muestra, decidir si debe 
 
 - **Pie de foto:** En la imagen se observa el derrame y como lo hemos retirado
 - **Medida crítica demostrada:** Realizando una correcta eliminación controlamos el riesgo de contaminación o salpicaduras
-- **Momento del procedimiento:** [Completa]
+- **Momento del procedimiento:** Punto 10 del procedimiento 2, dónde nos indica como actúar ante el derrame
 
 ### Imagen 5 — Procesamiento y eliminación correcta de la muestra
 
