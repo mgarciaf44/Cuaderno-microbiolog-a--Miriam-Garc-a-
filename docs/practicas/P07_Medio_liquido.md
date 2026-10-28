@@ -262,7 +262,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Dispensación y esterilización | [Seis tubos: volumen dispensado, identificación, ciclo y controles; indica incidencias y modalidad] |
 | Componentes, lotes y caducidades relevantes | [Completa] |
 | Controles | [Ir al punto 9.1: Registro de observaciones y cálculos](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P07_Medio_liquido.md#91-registro-de-observaciones-y-c%C3%A1lculos)|
-| Resultado | [Ir al punto 9:Observaciones y resultados] |
+| Resultado | [Ir al punto 9:Observaciones y resultados](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P07_Medio_liquido.md#9-observaciones-y-resultados-alumnado--rellenable--durante)|
 | Interpretación | [Ir al punto 12:Interpretación técnica] |
 | Incidencias y acciones correctoras | [Ir al punto 11:Incidencias, errores y medidas correctoras] |
 | Ruta de residuos y conservación | [Completa] |
