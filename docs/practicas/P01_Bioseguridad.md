@@ -161,7 +161,7 @@ En el puesto observamos un espacio en la mesa con nuestro porpio grifo, un conte
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
 | Zona y señalización analizadas | Se identificó la zona del derrame y se delimitó para evitar tocarlo | Si | Se redujo el riesgo de contacto|
-| Recepción e identificación trazables | Se comprobó la identificación y el estado de la muestra | Si] | Nos permitió valorar si podría aceptarse o debía aislarse |
+| Recepción e identificación trazables | Se comprobó la identificación y el estado de la muestra | Si | Nos permitió valorar si podría aceptarse o debía aislarse |
 | Derrame contenido y descontaminado | Se delimitó el derrame de agua estancada y se limpió utilizando la protección adecuada| Si| Se evitó la propagación de posibles microorganismos |
 | Residuos procesados y eliminados correctamente | EL material utilizado se depositó en el contenedor correspondiente |Si | Se evitó contaminación y se respetaron las normas de seguridad |
 | Registro y comunicación final | Se documentó la actuación y se comunicaron las medidas adoptadas | Si | Se garantizó la trazabilidad y el seguimineto del incidente |
