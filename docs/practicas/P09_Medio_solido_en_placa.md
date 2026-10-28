@@ -239,7 +239,7 @@ El manejo estéril durante le vertido me ayudará a prevenir contaminaciones y o
 | Agrupamiento | [Individual / equipo; especifica] |
 | Medio, fórmula, volumen y número de placas | [Agar nutritivo comercial; fabricante/dosis según etiqueta; 125 mL objetivo; número real de placas] |
 | Componentes, lotes y caducidades relevantes | [Producto en polvo, fabricante, lote, caducidad y dosis consultada] |
-| Controles | [Resume o enlaza al apartado 9.1] |
+| Controles | [Ir al punto 9.1: Registro de observaciones y cálculos](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P09_Medio_solido_en_placa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Resultado | [Resume o enlaza al apartado 9] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
