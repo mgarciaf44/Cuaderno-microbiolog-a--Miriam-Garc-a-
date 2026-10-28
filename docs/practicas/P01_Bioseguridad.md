@@ -272,7 +272,8 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Resultado | [Ir al punto 9.2: Resultado principal de la práctica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P01_Bioseguridad.md#92-resultado-principal-de-la-pr%C3%A1ctica)|
 | Interpretación | [Ir al punto 12: Interpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P01_Bioseguridad.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras |[Ir al punto 11: Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P01_Bioseguridad.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
-| Ruta de residuos aplicada | [Completa]
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos aplicada |Los residuos contaminados se recogieron en un recipiente adecuado, se separaron según su tipo y se eliminaron siguiendo el protocolo de bioseguridad del laboratorio.|
+
+| Estado de entrega |Entregado|
 
 ---
