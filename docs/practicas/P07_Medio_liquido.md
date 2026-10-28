@@ -257,7 +257,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Identificador de práctica | `P07` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
-| Agrupamiento | [Individual / equipo; especifica] |
+| Agrupamiento | Equipo: Paula y Ariadna |
 | Medio, dosis y preparación | [BHI: fabricante/referencia, dosis de etiqueta, masa calculada/pesada y preparación de 50 mL] |
 | Dispensación y esterilización | [Seis tubos: volumen dispensado, identificación, ciclo y controles; indica incidencias y modalidad] |
 | Componentes, lotes y caducidades relevantes | [Completa] |
