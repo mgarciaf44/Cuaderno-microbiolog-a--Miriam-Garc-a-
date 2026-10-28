@@ -124,7 +124,7 @@ Esta alternativa resulta útil si se quiere reservar parte del liófilo seco par
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha real de realización:** 28/10/26
 - **Grupo:** Grupo 3
-- **Pareja o equipo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
+- **Pareja o equipo, si procede:** Grupo: Ariadna, Paula y Miriam 
 - **Rol o tarea principal que realizaste:** [Describe tu participación]
 - **Modalidad y ruta realmente realizadas:** Ejecución real supervisada
 - **Referencia de vial, registro o caso docente:** [Completa con el código autorizado; no incluyas datos sensibles]
@@ -255,7 +255,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Identificador de práctica | `P08` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD3 / RA03-RA04 / CE03.d–CE03.h; CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja / equipo; especifica] |
+| Agrupamiento | Equipo: Ariadna, Paula y Miriam|
 | Modalidad y origen de la evidencia | [Completa] |
 | Referencia autorizada de protocolo o caso | [Completa] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
