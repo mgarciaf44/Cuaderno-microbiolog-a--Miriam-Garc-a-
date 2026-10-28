@@ -215,19 +215,19 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué decisión sobre la fórmula, el agente gelificante o la dispensación consideras más crítica para obtener placas de calidad y cómo comprobaste que se realizó correctamente?
 
-   [Respuesta del alumnado]
+La decisión más crítica fue preparar correctamente el medio con agar y dispensarlo de forma estéril. Comprobé que se solidificara y que las placas no presentaran contaminación visible.
 
 2. **Interpretación:** ¿Cómo interpretas la presencia de condensación excesiva en la tapa de las placas tras su solidificación, y qué impacto negativo puede tener en el momento de realizar una siembra por extensión o estría?
-
-   [Respuesta del alumnado]
+La condensación excesiva indica acumulació de humedad en la tapa. Puede provocar que las gotas caigan sobre el agar, dispersen los microoganismos y dificulten la interpretación del crecimiento
+   
 
 3. **Conclusiones:** ¿Qué datos mínimos de trazabilidad deben figurar obligatoriamente en el etiquetado de cada placa (o paquete de placas) para garantizar su correcta identificación y control de calidad a largo plazo?
 
-   [Respuesta del alumnado]
+   Cada placa debe incluir el nombre del medio, la fecha de preparación, el número de lote y la identificación de quién lo preparó, para garantizar su trazabilidad
 
 4. **Aprendizaje y transferencia:** ¿De qué manera la destreza adquirida en el manejo estéril durante el vertido de placas influirá en la precisión de tus futuras técnicas de inoculación y siembra?
 
-   [Respuesta del alumnado]
+El manejo estéril durante le vertido me ayudará a prevenir contaminaciones y obtener resultados más fiables en futuras técnicas de inoculación y siembra
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
