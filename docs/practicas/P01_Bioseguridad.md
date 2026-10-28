@@ -268,7 +268,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | UD / RA / CE | `UD1 / RA01 / CE01.a–CE01.i` |
 | Agrupamiento | Equipo: Rebeca, Diego, Cristina, Ariadna y Paula  |
 | Materiales o lotes relevantes | Bote con agua estancada   |
-| Controles | [Ir al punto 9: Controles y resultados] |
+| Controles | [Ir al punto 9: Controles y resultados](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P01_Bioseguridad.md#9-controles-y-resultados-alumnado--rellenable--durante) |
 | Resultado | [Ir al punto 9.2: Resultado principal de la práctica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P01_Bioseguridad.md#92-resultado-principal-de-la-pr%C3%A1ctica)|
 | Interpretación | [Ir al punto 12: Interpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P01_Bioseguridad.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras |[Ir al punto 11: Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P01_Bioseguridad.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
