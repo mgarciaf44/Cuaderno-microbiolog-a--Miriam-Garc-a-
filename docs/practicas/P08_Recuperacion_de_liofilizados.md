@@ -121,12 +121,12 @@ Esta alternativa resulta útil si se quiere reservar parte del liófilo seco par
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha real de realización:** 28/10/26
+- **Grupo:** Grupo 3
 - **Pareja o equipo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
 - **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad y ruta realmente realizadas:** [Ejecución real supervisada, ruta A o B / demostración parcial / práctica detenida antes de abrir; especifica]
+- **Modalidad y ruta realmente realizadas:** Ejecución real supervisada
 - **Referencia de vial, registro o caso docente:** [Completa con el código autorizado; no incluyas datos sensibles]
 - **Responsable que autorizó y supervisó la ejecución:** [Completa]
 
