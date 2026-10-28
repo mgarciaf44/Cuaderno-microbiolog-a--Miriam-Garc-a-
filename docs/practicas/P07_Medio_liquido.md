@@ -261,10 +261,10 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Medio, dosis y preparación | [BHI: fabricante/referencia, dosis de etiqueta, masa calculada/pesada y preparación de 50 mL] |
 | Dispensación y esterilización | [Seis tubos: volumen dispensado, identificación, ciclo y controles; indica incidencias y modalidad] |
 | Componentes, lotes y caducidades relevantes | [Completa] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
+| Controles | [Ir al punto 9.1: Registro de observaciones y cálculos](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P07_Medio_liquido.md#91-registro-de-observaciones-y-c%C3%A1lculos)|
+| Resultado | [Ir al punto 9:Observaciones y resultados] |
+| Interpretación | [Ir al punto 12:Interpretación técnica] |
+| Incidencias y acciones correctoras | [Ir al punto 11:Incidencias, errores y medidas correctoras] |
 | Ruta de residuos y conservación | [Completa] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
