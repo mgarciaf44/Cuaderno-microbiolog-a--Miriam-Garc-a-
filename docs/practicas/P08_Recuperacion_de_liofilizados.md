@@ -214,7 +214,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-|    Vertido del uno de los tubos de caldo BHI | Demasiada inclinación del tubo | Limpiarlo correctamente, cambiar el tubo y cambio de EPI (guantes) | No, ,no ha supuesto ningñun problema en la práctica |
+|    Vertido del uno de los tubos de caldo BHI | Demasiada inclinación del tubo | Limpiarlo correctamente, cambiar el tubo y cambio de EPI (guantes) | No,no ha supuesto ningñun problema en la práctica |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -261,7 +261,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias, medidas y escalado | [Resume o enlaza al apartado 11] |
+| Incidencias, medidas y escalado | [Ir a punto 11: Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
 | Ruta de residuos o devolución del material | [Completa] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
