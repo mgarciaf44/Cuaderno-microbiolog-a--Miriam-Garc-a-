@@ -214,7 +214,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+|    Vertido del uno de los tubos de caldo BHI | Demasiada inclinación del tubo | Limpiarlo correctamente, cambiar el tubo y cambio de EPI (guantes) | No, ,no ha supuesto ningñun problema en la práctica |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
