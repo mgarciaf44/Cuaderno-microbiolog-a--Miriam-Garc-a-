@@ -262,7 +262,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Referencia autorizada de protocolo o caso | [Instrucciones técnicas de la CECT para recuperación de cultivos liofilizados](https://www.uv.es/uvweb/coleccion-espanola-cultivos-tipo/es/documentacion/instrucciones-tecnicas-procedimientos/instrucciones-uso-productos-cect-1285953961369.html) |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
+| Interpretación | [Ir al punto 12: INterpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias, medidas y escalado | [Ir a punto 11: Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
 | Ruta de residuos o devolución del material | [Completa] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
