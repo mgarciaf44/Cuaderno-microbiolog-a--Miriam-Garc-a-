@@ -258,8 +258,8 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD3 / RA03-RA04 / CE03.d–CE03.h; CE04.a–CE04.e` |
 | Agrupamiento | Equipo: Ariadna, Paula y Miriam|
-| Modalidad y origen de la evidencia | [Completa] |
-| Referencia autorizada de protocolo o caso | [Completa] |
+| Modalidad y origen de la evidencia | Práctica real presencial  |
+| Referencia autorizada de protocolo o caso | [Instrucciones técnicas de la CECT para recuperación de cultivos liofilizados](https://www.uv.es/uvweb/coleccion-espanola-cultivos-tipo/es/documentacion/instrucciones-tecnicas-procedimientos/instrucciones-uso-productos-cect-1285953961369.html) |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
