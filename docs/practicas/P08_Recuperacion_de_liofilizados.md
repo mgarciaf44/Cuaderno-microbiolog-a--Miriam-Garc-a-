@@ -138,14 +138,16 @@ Enumera los recursos reales: incluye el tubo de BHI de 8 mL de P07 y el material
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Como instrumental hemos utilizado: gradilla, pinzas, placa de Petri estéril, asa de siembra, rotulador permanente y vaso de precipitado |
+| Equipos |Hemos utilizado : microscopio, el mechero bunsen y la incubadora |
+| Reactivos/materiales | Hemos usado el medio de cultivo BHI, polvo de las cepas bacterianas, pipeta pasteur, papel de filtro, alcohol y agua destilada |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+|Papel de filtro |Asimilable a lo urbano |
+|Algodón de las cepas|Biológico|
+|Placa de Petri|Biológico|
+|Resto de ampolla con el polvo de las cepas bacterianas|Biológico infeccioso|
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
