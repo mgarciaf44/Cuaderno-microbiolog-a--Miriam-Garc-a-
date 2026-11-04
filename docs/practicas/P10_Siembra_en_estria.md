@@ -104,13 +104,13 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha de ejecución:** [dd/mm/aaaa]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha de ejecución:** 04/10/2026
 - **Fecha de lectura, si procede:** [dd/mm/aaaa / pendiente / no aplicaba]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada; indica si fue individual o por parejas]
+- **Grupo:** G3
+- **Pareja de trabajo, si procede:** Trabajo en grupo: Ariadna, Paula y Miriam 
+- **Rol o tarea principal que realizaste:** Realizar el desembalaje de las placas y realizar la siembra
+- **Modalidad realmente realizada:** Ejecución real supervisada
 - **Código autorizado del cultivo de trabajo de P08 y de la placa:** [Completa sin incluir datos sensibles]
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
