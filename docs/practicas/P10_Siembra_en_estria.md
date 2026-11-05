@@ -127,7 +127,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Guantes| Biológico (si ha entrado en contacto con el cultivo) si no es así es asimilable a lo urbano |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
