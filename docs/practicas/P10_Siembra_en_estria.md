@@ -218,7 +218,7 @@ Uno de los errores más importantes que destacaría sería hacer demasiada presi
 | Modalidad y origen del material o evidencia | [Completa] |
 | Placa, medio y referencia autorizada | [Completa] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Ir al apartado 9.1:Registro de observaciones y cálculo]() |
+| Resultado | [Ir al apartado 9.1:Registro de observaciones y cálculo](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P10_Siembra_en_estria.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al apartado 12: Interpretación técnica]() |
 | Incidencias, medidas y escalado | [Ir al apartado 11: Incidencias, errores y medidas correctoras]()|
 | Ruta de residuos y estado final de la placa | Los residuos contaminados se recogieron en un recipiente adecuado, se separaron según su tipo y se eliminaron siguiendo el protocolo de bioseguridad del laboratorio. |
