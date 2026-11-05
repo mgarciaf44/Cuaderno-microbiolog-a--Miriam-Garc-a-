@@ -216,7 +216,7 @@ Uno de los errores más importantes que destacaría sería hacer demasiada presi
 | UD / RA / CE | `UD3 / RA04 / CE04.a–CE04.e` |
 | Agrupamiento | Grupo: Ariadna, Paula y Miriam |
 | Modalidad y origen del material o evidencia | [Completa] |
-| Placa, medio y referencia autorizada | [Completa] |
+| Placa, medio y referencia autorizada | Placa con medio sólido (agar nutritivo) y medio de cultivo de la P08 |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Ir al apartado 9.1:Registro de observaciones y cálculo](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P10_Siembra_en_estria.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al apartado 12: Interpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P10_Siembra_en_estria.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
