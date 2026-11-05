@@ -121,9 +121,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | El instrumental que hemos utilizado ha sido: asa de siembra, gradilla, placas con medio sólido |
+| Instrumental | El instrumental que hemos utilizado ha sido: asa de siembra, gradilla, placas con medio sólido y cultivo en medio liquido de la P08 |
 | Equipos |Hemos utilizado el mechero Bunsen|
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Reactivos/materiales | Papel de filtro para preparar el material antes de dirigirnos a los mecheros |
 
 | Residuo previsto | Tipo |
 |---|---|
