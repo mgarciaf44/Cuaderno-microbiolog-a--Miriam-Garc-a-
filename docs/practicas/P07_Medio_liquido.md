@@ -236,19 +236,25 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento:** ¿Qué precaución específica tomaste al elegir los tapones o cierres de los tubos antes de introducirlos en el autoclave y qué consecuencias de seguridad habría tenido cerrarlos herméticamente?
 
-   [Respuesta del alumnado]
+ Al elegir los tapones, tuve en cuenta que no debían cerrar los tubos herméticamente, sino permitir cierta salida de aire durante el autoclavado. Si los hubiera cerrado completamente, podría haberse acumulado presión en su interior, provocando la rotura de los tubos o accidentes durante la esterilización.
 
 **2. Interpretación:** El procedimiento indica que no se debe añadir corrector de pH, pero que podría exigirse su comprobación. Si tuvieras que medir el pH del BHI reconstituido, ¿en qué momento exacto del procedimiento descrito lo harías y por qué sería un error medirlo *después* de que los tubos salgan del autoclave?
 
-   [Respuesta del alumnado]
+ Mediría el pH una vez reconstituido y disuelto completamente el medio BHI, antes de repartirlo en los tubos y realizar el autoclavado. Así podría comprobar que el medio tiene el pH adecuado antes de esterilizarlo. Medirlo después podría dar lugar a errores debido a los cambios que pueden producirse durante el calentamiento
 
 **3. Conclusiones:** Si dentro de unos días observaras que uno de los tubos almacenados presenta turbidez sin haber sido inoculado por nadie, ¿qué fallo en el procedimiento, material o equipo deducirías que ha ocurrido?
 
-   [Respuesta del alumnado]
+Deduciría que se ha producido una contaminación accidental durante la preparación o manipulación del medio. Podría deberse a una esterilización incorrecta, a tubos o tapones contaminados o a no haber mantenido unas condiciones adecuadas de asepsia. Por eso, aunque el tubo no se haya inoculado, pueden aparecer microorganismos y producir turbidez.
 
 **4. Aprendizaje y transferencia:** Imagina que en un laboratorio real te piden escalar esta preparación para hacer 150 tubos de 8 mL de BHI. ¿Cómo modificarías tus cálculos iniciales de masa y volumen total (incluyendo un margen de seguridad proporcional)?
 
-   [Respuesta del alumnado]
+Primero calcularía el volumen necesario:
+
+* 150 tubos × 8 mL = 1.200 mL (1,2 L).
+
+* Añadiría un margen de seguridad del 10 % para evitar quedarme corta.
+
+* Volumen total: 1.320 mL (1,32 L).
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
