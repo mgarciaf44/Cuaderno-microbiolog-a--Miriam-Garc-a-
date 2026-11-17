@@ -185,7 +185,7 @@ La siembra en estría simple continua se realizó para cultivar los microorganis
 
 Valora si alcanzaste el objetivo de realizar una siembra en estría simple o continua de forma segura. Relaciona razonadamente el objetivo con el procedimiento y el resultado registrado; identifica cualquier limitación o resultado pendiente.
 
-[Escribe aquí tu conclusión.]
+El objetivo de realizar una siembra en estría simple se ha cumplido, ya que se ha extendido el inóculo sobre la superficie del medio de cultivo sólido, siguiendo el procedimiento adecuado y manteniendo las condiciones de esterilidad. La práctica ha permitido conocer y aplicar esta técnica de siembra para favorecer el crecimiento microbiano. No obstante, será necesario esperar a la incubación para valorar el crecimiento obtenido y comprobar los resultados.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
