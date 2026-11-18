@@ -29,7 +29,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Campo | Registro del alumnado |
 | --- | --- |
 | Nombre y apellidos |Miriam García Fernández |
-| Grupo / pareja de trabajo | Individual |
+| Grupo / pareja de trabajo | G3, Individual |
 | Fecha de realización |18/10/26 |
 | Fecha de lectura o revisión | [dd/mm/aaaa] |
 | Rol desempeñado | Operadora: realizo las siembras |
