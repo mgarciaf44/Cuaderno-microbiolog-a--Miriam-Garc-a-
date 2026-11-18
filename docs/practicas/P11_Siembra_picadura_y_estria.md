@@ -28,11 +28,11 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 
 | Campo | Registro del alumnado |
 | --- | --- |
-| Nombre y apellidos | [Escribe aquí] |
-| Grupo / pareja de trabajo | [Escribe aquí] |
-| Fecha de realización | [dd/mm/aaaa] |
+| Nombre y apellidos |Miriam García Fernández |
+| Grupo / pareja de trabajo | Individual |
+| Fecha de realización |18/10/26 |
 | Fecha de lectura o revisión | [dd/mm/aaaa] |
-| Rol desempeñado | [Operador/a, observador/a, registrador/a u otro] |
+| Rol desempeñado | Operadora: realizo las siembras |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
 | Cultivo previo y colonia asignada | [Código trazable autorizado; no añadas datos sensibles] |
 | Códigos de los tubos A, B y C | [Escribe aquí, sin datos sensibles] |
