@@ -67,12 +67,12 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 ---
 # Tu cuaderno de prácticas
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha real de realización:** 25/11/2026
+- **Grupo:** G3
 - **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
 - **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real con colonia autorizada / alternativa docente; describe cuál]
+- **Modalidad realmente realizada:** Ejecución real con colonia autorizada
 - **Código de cepa y colonia asignada:** [Registra el código docente, medio/origen conocido y fecha de lectura; no inventes datos]
 - **Kit de Gram utilizado:** [Fabricante o referencia, lote y caducidad disponibles]
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
