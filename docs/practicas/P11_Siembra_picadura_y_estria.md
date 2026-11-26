@@ -34,8 +34,8 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Fecha de lectura o revisión | [dd/mm/aaaa] |
 | Rol desempeñado | Operadora: realizo las siembras |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
-| Cultivo previo y colonia asignada | [Código trazable autorizado; no añadas datos sensibles] |
-| Códigos de los tubos A, B y C | [Escribe aquí, sin datos sensibles] |
+| Cultivo previo y colonia asignada | Bacillus|
+| Códigos de los tubos A, B y C |  |
 
 ---
 
@@ -207,9 +207,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Incluye la colonia asignada y tres tubos con medio sólido: A y C inclinados; B recto.] |
+| Instrumental | Asa de siembra, hilo de siembra |
+| Equipos | Mechero Bunsen |
+| Reactivos/materiales | Colonia de Bacillus y tres tubos con medio sólido: A y C inclinados; B recto |
 
 | Residuo previsto | Tipo |
 |---|---|
