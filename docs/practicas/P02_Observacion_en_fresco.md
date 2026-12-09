@@ -142,17 +142,21 @@ El guion de práctica aportado por el profesorado, *P1_Observación de agua esta
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Completa] |
-| Estado del portaobjetos y cubreobjetos | [Completa] |
-| Material y equipo efectivamente utilizados | [Completa] |
-| Aumento(s) utilizado(s) | [Completa] |
-| Medidas de seguridad aplicadas | [Completa] |
+| Autorización o modalidad segura de la muestra | Se utilizó una muestra de agua estancada
+autorizada |
+| Estado del portaobjetos y cubreobjetos | Se comprueba que el portaobjetos estaba limpio y
+sin roturas |
+| Material y equipo efectivamente utilizados | Microscopio óptico, portaobjetos, cubreobjetos,
+pipeta Pasteur y muestra de agua estancada |
+| Aumento(s) utilizado(s) | 4x, 10x y 40x |
+| Medidas de seguridad aplicadas | Uso de bata y guantes, limpieza del puesto de trabajo e
+higiene de manos antes y después de la práctica. |
 
 ### 8.2 Hipótesis u observación inicial
 
 Antes de observar, indica qué esperas encontrar o qué características crees que podrían ser relevantes para la muestra. Si trabajaste con material docente o un vídeo, formula la hipótesis a partir de la información disponible.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+Se esperaba encontrar diferentes microorganismos y estructuras microscópicas que se encuentran en el agua estancada, como protozoos, algas y otros organismos. También seespera observar movimientos de algunos microorganismos aunque se deben diferenciar de las corrientes de líquidos o movimientos accidentales.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -160,27 +164,30 @@ Antes de observar, indica qué esperas encontrar o qué características crees q
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Preparación limpia y sin burbujas que impidan la lectura | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Campo observado de forma sistemática | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Movimiento diferenciado de corrientes o artefactos | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Preparación limpia y sin burbujas que impidan la lectura | La muestra se observó de
+manera adecuado sin burbujas que impidan la lectura | Sí | La muestra sin burbujas nos
+permite observar la muestra de manera clara, si hubiera burbujas se repetiría el proceso |
+| Enfoque e iluminación adecuados | Se ajusta el enfoque y la iluminación para observar
+correctamente la muestra | Sí | Se permite distinguir las estructuras que se encuentran en los campos microscópicos |
+| Campo observado de forma sistemática | Se recorrió en forma de zigzag la preparación para intentar encontrar posibles microorganismos | Sí | Si realizamos la observación de esta manera se facilita encontrar microorganismos |
+| Movimiento diferenciado de corrientes o artefactos | Se comprobó de manera adecuada si los elementos/microorganismos encontrados, se movían por sí solos o por corrientes de agua| Parcialmente | Algunos movimientos se pueden confundir con corrientes del líquido o movimiento browniano, por lo que no se puede confirmar con seguridad la movilidad propia.|
 
 ### 9.2 Registro de hallazgos
 
 | Hallazgo | Preparación utilizada | Morfología, tamaño relativo y disposición | ¿Se observó movimiento? | Interpretación inicial |
 |---|---|---|---|---|
-| [Hallazgo 1] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 2] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 3] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 4] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 5] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Hallazgo 6] | [Sin concentración / concentrada] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
+|Paramecio| Concentrada | Organismo unicelular, ovalado y alargado, rodeado de cilios. | si | Movimiento rápido y activo mediante sus cilios. |
+| Euglena| Concentrada | Microorganismo unicelular, alargado y de color verdoso.| Sí |Se desplaza mediante un flagelo. |
+| Algas | Concentrada | Estructuras pequeñas, de color verde y formas variadas. | No | no se observa movilidad |
+| Bacterias | Concentrada | Estructuras muy pequeñas, con formas redondeadas y
+alargadas.| No | No se puede determinar su movilidad |
 
 ### 9.3 Resultado principal
 
 Resume los hallazgos más relevantes y especifica qué resultado procede de observación real, preparación segura, imagen docente o vídeo.
 
-[Escribe aquí el resultado principal.]
+Examinamos la muestra utilizando diferentes aumentos y se recorre el campo microscópico en forma de zigzag para encontrar posibles microorganismos y estructuras. La preparación
+permitió observar elementos microscópicos presentes en el agua. También se intentó diferenciar la movilidad propia de los organismos de los movimientos producidos por corrientes del líquido. La identificación de los elementos observados se consideraorientativa, ya que la observación en fresco no permite confirmar por sí sola la especie de un microorganismo.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -224,39 +231,42 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias|  |  | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los hallazgos usando las características observadas, los controles de calidad y las evidencias visuales. Distingue con claridad entre una identificación orientativa, una hipótesis y una conclusión que no puede sostenerse con la información disponible. Explica también si el movimiento observado podría deberse a corrientes, vibración o movimiento browniano.
 
-[Escribe aquí tu interpretación técnica.]
+Se alcanzó el objetivo de la práctica. La observación en fresco permite estudiar microorganismos y otras estructuras presentes en el agua estancada sin teñirla. Con el microscopio se observa la forma, el tamaño y el posible movimiento de los microorganismos. No siempre se puede confirmar la movilidad propia debido a que los movimientos se pueden confundir. Además la identificación de los microorganismos es orientativa y se confirma con otras pruebas.
+
+
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y registrar una muestra en fresco. Explica qué evidencias sostienen tu conclusión y qué limitaciones tuvo la práctica o el material utilizado.
 
-[Escribe aquí tu conclusión.]
-
+Mediante esta práctica se aprendió a preparar y observar una muestra de agua estancada en fresco, utilizando el microscopio óptico para localizar posibles microorganismos y estructuras microscópicas. La principal limitación es que la observación en fresco no permite identificar con seguridad las especies ni determinar si todos los movimientos son propios de los organismos. Por tanto, los resultados deben considerarse orientativos y sería necesario utilizar otras técnicas para confirmar las identificaciones.
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
 
 1. **Procedimiento:** ¿Qué decisión durante la preparación influyó más en la calidad de la observación microscópica y cómo comprobaste su efecto?
 
-   [Respuesta del alumnado]
+La decisión que más influyó en la calidad de la observación fue colocar correctamente la gota de agua y el cubreobjetos, evitando que se formen burbujas y el exceso de líquido. Comprobé su efecto ajustando el enfoque y la iluminación del microscopio, lo que permitió
+ver mejor las estructuras de la muestra.
 
 2. **Interpretación:** ¿Qué indicios utilizaste para decidir si el desplazamiento observado era movilidad propia, una corriente o un artefacto? ¿Qué información adicional necesitarías para afirmarlo con mayor seguridad?
 
-   [Respuesta del alumnado]
+Me fijé en la dirección y continuidad del movimiento de los elementos observados. Un desplazamiento propio presenta una trayectoria dirigida, mientras que las corrientes llevan diferentes partículas en una misma dirección. Para confirmarlo es necesario observar durante más tiempo o repetir la preparación.
 
 3. **Conclusiones:** ¿Cuál de tus evidencias —registro, fotografía o esquema— respalda mejor la conclusión principal? Explica también una limitación de esa evidencia.
 
-   [Respuesta del alumnado]
+La fotografía del campo microscópico es la evidencia más útil porque permite visualizar directamente las estructuras observadas. Sin embargo, tiene como limitación que no siempre permite identificar con seguridad los microorganismos ni comprobar su movilidad, por lo que se deben realizar otras técnicas.
 
 4. **Aprendizaje y transferencia:** ¿Qué mejorarías en una próxima observación en fresco y cómo aplicarías ese aprendizaje a una tinción o a otra técnica microscópica?
 
-   [Respuesta del alumnado]
+Mejoraría la preparación de la muestra. Esto también sería útil en las técnicas de tinción, ya que una buena preparación facilita la observación y diferenciación de las estructuras celulares.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
