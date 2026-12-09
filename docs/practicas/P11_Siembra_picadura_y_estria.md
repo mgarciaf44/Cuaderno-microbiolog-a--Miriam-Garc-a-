@@ -252,7 +252,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 1 — Cultivo o colonias que se van a sembrar
 
-**Evidencia:** ![Cultivo inicial de Bacillus](imagenes/P11/P11_01_Cultivo_inicial.jpg)
+**Evidencia:** ![Cultivo o colonias que se van a sembrar](../assets/P11/Cultivo_o_colonias_que_se_van_a_sembrar.jpg)
 **Pie de foto técnico:** Cultivo docente previo de Bacillus del que se seleccionó la colonia para realizar las tres siembras.
 **Autoría y procedencia:** Compartida con el grupo
 
