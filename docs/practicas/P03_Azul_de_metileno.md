@@ -145,11 +145,11 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha real de realización:** 01/10/26
 - **Grupo:** Grupo 3
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:** Preparación de la muestra, aplicación del azul de metileno, preparación del portaobjetos y observación microscópica.
 - **Modalidad realmente realizada:** Muestra autorizada
-- **Código o descripción de la muestra/material docente:** [Completa sin incluir datos personales o clínicos]
-- **Reactivo utilizado:** [Nombre, concentración indicada por el centro, lote o referencia si procede]
+- **Código o descripción de la muestra/material docente:** Muestra autorizada de agua estancada
+- **Reactivo utilizado:** Azul de metileno.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -157,17 +157,17 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Completa] |
-| FDS y estado del reactivo | [Completa] |
-| EPI y medidas de seguridad aplicadas | [Completa] |
-| Estado del portaobjetos y cubreobjetos | [Completa] |
-| Aumento(s) utilizado(s) | [Completa] |
+| Autorización o modalidad segura de la muestra |Se utilizó una muestra autorizada para la realización de la práctica. |
+| FDS y estado del reactivo |Se comprobó la identificación del azul de metileno y su disponibilidad para uso docente. |
+| EPI y medidas de seguridad aplicadas | Se utilizaron las medidas de protección indicadas por el centro, evitando el contacto directo con la muestra y el colorante. |
+| Estado del portaobjetos y cubreobjetos |Se utilizaron materiales limpios y en condiciones adecuadas para la preparación microscópica. |
+| Aumento(s) utilizado(s) | Microscopio óptico. Objetivo: 4x, 10x o 40x |
 
 ### 8.2 Hipótesis de comparación
 
 Antes de observar, indica qué diferencia esperas encontrar entre la preparación en fresco de P02 y la preparación teñida con azul de metileno. Si trabajaste con una imagen o preparación docente, formula la hipótesis a partir de la información disponible.
 
-[Escribe aquí tu hipótesis.]
+Antes de realizar la observación, se esperaba que la tinción con azul de metileno aumentara el contraste de la muestra respecto a la preparación en fresco de P02. Se preveía que el colorante facilitara la visualización de determinados contornos y estructuras, aunque también podía modificar el aspecto natural de los organismos y limitar la observación de algunas características.
 
 ## 9. Controles y resultados de la tinción [ALUMNADO · RELLENABLE · DURANTE]
 
