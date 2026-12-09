@@ -152,7 +152,7 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 ![Preparación segura](../assets/P10/preparacion_segura_01.jpg)
 
-- **Pie de foto:** Se observa el puesto desinfectado con alcohol de 70, nuestra placa etiquetada, el material mencionado anteriormente y de EPIS la bata y guantes.
+- **Pie de foto:** Se observa el puesto con el mechero bUnsen encendido, nuestra placa etiquetada, el material mencionado anteriormente y de EPIS la bata y guantes.
 
 - **Control de seguridad o trazabilidad que demuestra:** Placa marcada con la cepa o muestra, la fecha de inoculación y la persona o grupo responsable; tubo y medio íntegros; EPI y desinfección aplicados conforme al [PNT-010 del centro](#16-fuentes-tecnicas-y-documentales).
 
