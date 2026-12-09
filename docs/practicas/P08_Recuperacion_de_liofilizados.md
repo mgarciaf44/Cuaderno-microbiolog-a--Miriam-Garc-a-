@@ -261,7 +261,7 @@ Todo el material debe estar correctamente identificado y acompañado de informac
 | UD / RA / CE | `UD3 / RA03-RA04 / CE03.d–CE03.h; CE04.a–CE04.e` |
 | Agrupamiento | Equipo: Ariadna, Paula y Miriam|
 | Modalidad y origen de la evidencia | Práctica real presencial  |
-| Referencia autorizada de protocolo o caso| (https://www.uv.es/uvweb/coleccion-espanola-cultivos-tipo/es/documentacion/instrucciones-tecnicas-procedimientos/instrucciones-uso-productos-cect-1285953961369.html) |
+| Referencia autorizada de protocolo o caso| Protocolo P08 «Recuperación de liofilizados», ruta A (pasos 1–6), ruta B, y práctica P07 «Preparación del medio líquido BHI».(https://www.uv.es/uvweb/coleccion-espanola-cultivos-tipo/es/documentacion/instrucciones-tecnicas-procedimientos/instrucciones-uso-productos-cect-1285953961369.html) |
 | Controles | [Se comprobó la identificación y el estado de la ampolla, se verificó que el medio BHI estuviera correctamente preparado y esterilizado y se mantuvieron las condiciones de asepsia. Como evidencia del resultado, se observó turbidez en el tubo de BHI tras la inoculación, lo que indica un posible crecimiento bacteriano. Sin embargo, es necesario realizar un cultivo adicional en medio sólido |
 | Resultado | [Ir al apartado 9.1](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al punto 12: Interpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
