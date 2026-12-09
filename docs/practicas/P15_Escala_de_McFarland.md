@@ -66,11 +66,11 @@ Completa antes de empezar:
 ### [ALUMNADO · RELLENABLE] Comprobación previa
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | [ ] | [Escribe aquí] |
-| Se consultaron las FDS de los productos utilizados | [ ] | [Escribe aquí] |
-| Se comunicaron EPI, supervisión y medios de emergencia | [ ] | [Escribe aquí] |
-| Se confirmó la ruta de residuos químicos antes de empezar | [ ] | [Escribe aquí] |
-| Están disponibles diez tubos de 15 mL y el material/equipo requerido | [ ] | [Escribe aquí] |
+| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | Si |  |
+| Se consultaron las FDS de los productos utilizados | Si | Se consultaron las fichas de todos los reactivos utilizados|
+| Se comunicaron EPI, supervisión y medios de emergencia | Si | [ |
+| Se confirmó la ruta de residuos químicos antes de empezar | Si | |
+| Están disponibles diez tubos de 15 mL y el material/equipo requerido | Si | Si, disponemos de todo en el inventario del laboratorio, se revisó antes de empezar la práctica |
 ---
 ## 5. Fundamento técnico
 La reacción entre las disoluciones de cloruro de bario dihidratado y ácido sulfúrico produce sulfato de bario en suspensión. La proporción de las dos disoluciones cambia de un tubo a otro y genera el gradiente de turbidez de la escala.
@@ -79,7 +79,10 @@ Se preparan 110 mL de ácido sulfúrico al 1 % (p/v) a partir de la concentraci�
 ### [ALUMNADO · RELLENABLE] Predicción razonada
 Antes de comenzar, responde:
 > ¿Por qué la turbidez de esta escala no representa una medida de células viables? Explica qué material se mezcla y qué producto observado genera el gradiente.
-[Escribe aquí]
+La turbidez de esta escala no representa una medida de células viables porque no se utilizan microorganismos. Se mezclan dos disoluciones químicas, cloruro de bario dihidratado y ácido sulfúrico, que reaccionan formando sulfato de bario en suspensión.
+
+La cantidad de precipitado suspendido genera diferentes grados de turbidez, que permiten obtener una serie de patrones químicos. Por tanto, el resultado es una referencia visual y no una medición directa de la concentración bacteriana.
+
 ---
 ## 6. Flujo de trabajo y criterios de calidad
 ### Flujo general
@@ -125,18 +128,20 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | Elemento | Registro del alumnado |
 | --- | --- |
 | Objetivo de la actividad | Preparar diez patrones químicos de turbidez de McFarland según la tabla de P15. |
-| Código del lote docente | [Escribe aquí] |
-| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | [Escribe aquí] |
-| Cloruro de bario dihidratado: identidad y lote | [Escribe aquí] |
+| Código del lote docente | No aplica|
+| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda |  |
+| Cloruro de bario dihidratado: identidad y lote | No aplica|
 | Fecha de preparación | 2/12/26|
-| Profesorado responsable de autorizar la preparación | [Escribe aquí] |
+| Profesorado responsable de autorizar la preparación | Antonio  |
 | Material biológico utilizado | No se utiliza en esta práctica. |
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 > Nombra un riesgo químico de los reactivos y la medida de control indicada por el profesorado en las FDS y la evaluación de riesgos.
 Los reactivos empleados presentan riesgos químicos que deben tenerse en cuenta durante la práctica. El ácido sulfúrico puede provocar quemaduras y el cloruro de bario dihidratado presenta toxicidad. Por ello, es imprescindible consultar las fichas de datos de seguridad (FDS), utilizar los equipos de protección indicados y seguir las instrucciones del profesorado.
 
 Los residuos que contienen bario o ácido deben gestionarse mediante el circuito de residuos químicos establecido por el centro, sin verterlos al desagüe.
+Uno de los riesgos de esta práctica es la exposición al ácido sulfúrico, que puede producir quemaduras. También debe tenerse en cuenta la toxicidad del cloruro de bario dihidratado.
 
+Para prevenir estos riesgos es necesario consultar las FDS, utilizar los EPI indicados y seguir las instrucciones del profesorado. Los reactivos y sus residuos deben permanecer dentro del circuito de gestión química establecido por el centro.
 ---
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DESPUÉS]
 ### 8.1 Verificación previa
