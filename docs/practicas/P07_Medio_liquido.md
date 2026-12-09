@@ -196,7 +196,7 @@ práctica, ya que si el pesaje no es el adecuado los resultados no serán óptim
 
 *Figura 4. Soporte, cierres o registro del ciclo autorizado; identifica si realizaste u observaste esta fase.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
+- **Pie del alumnado:** Ciclo colocado en el autoclave para autoclavar los botes con el caldo BHI
 - **Autoría y modalidad:** Compartida con el grupo
 
 ### Imagen 5 — Caldo BHI final y estado de control
@@ -205,9 +205,9 @@ práctica, ya que si el pesaje no es el adecuado los resultados no serán óptim
 
 ![Caldo BHI final y estado de control](../assets/P07/medio_final_etiquetado_o_control_de_calidad_03.jpg)
 
-*Figura 5. Tubos de BHI tras el enfriamiento; describe aspecto, integridad y controles realizados o pendientes.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
+
+- **Pie del alumnado:** Tubos BHI tras el enfriamiento, el aspecto es correcto
 - **Autoría y modalidad:** Compartida con el grupo
 
 Puedes añadir hasta tres evidencias más si son pertinentes; no fabriques imágenes para documentar una fase no realizada. Sube cada archivo a la ruta indicada y comprueba la vista previa.
