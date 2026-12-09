@@ -254,5 +254,5 @@ Es importante porque permite mantener la trazabilidad y evitar errores de identi
 | Código del lote y niveles preparados | |
 | Incidencias y decisión sobre el producto | No ha ocurrido ninguna incidencia  |
 | Ruta química de residuos indicada por el centro |  Circuito de residuos químicos autorizado por el centro. |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Autoevaluación | No terminada |
 ---
