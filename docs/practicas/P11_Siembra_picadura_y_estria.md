@@ -289,7 +289,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias |  | || No|
 
 ---
 
@@ -303,7 +303,8 @@ Redacta una interpretación breve y fundamentada:
 2. Indica qué controles, datos del medio y condiciones de lectura respaldan la descripción, o qué información falta.
 3. Explica qué conclusión no es posible extraer a partir de estas siembras por sí solas.
 
-[Escribe aquí]
+Al comparar los tres tubos podemos observar que cada técnica permite distribuir el inóculo de una manera diferente. En el tubo A, la siembra se realiza sobre la superficie del agar inclinado, por lo que el crecimiento se distribuye por la estría. En el tubo B, la inoculación se realiza mediante una picadura recta, por lo que el crecimiento sigue la trayectoria realizada. En el tubo C, se combinan ambas técnicas, se observa el crecimiento tanto en profundidad como en la superficie del agar.
+Para interpretar correctamente los resultados es necesario tener en cuenta el tipo de medio utilizado, las condiciones de lectura y los controles disponibles. No podemos identificar el microorganismo ni ver su movilidad o metabolismo mediante estas técnicas de siembra. Para ello serían necesarias pruebas complementarias.
 
 > **Recordatorio.** No atribuyas movilidad, metabolismo, identificación ni significado clínico a una observación si no dispones del medio y los controles específicos que lo sustenten.
 
