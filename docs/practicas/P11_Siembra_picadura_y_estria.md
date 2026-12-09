@@ -186,10 +186,10 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 | Técnica asignada al tubo A | Estría en superficie inclinada |
 | Técnica asignada al tubo B | Picadura en tubo recto |
 | Técnica asignada al tubo C | Picadura seguida de estría |
-| Cultivo previo y colonia asignada | [Código autorizado comunicado por el docente] |
+| Cultivo previo y colonia asignada |Colonia del cultivo docente previo|
 | Medio y disposición de cada tubo | A: medio sólido inclinado; B: medio sólido recto; C: medio sólido inclinado |
-| Controles o comparación docente | [Indica control previsto o «No aplica»] |
-| Límite de lectura indicado para la sesión | [Escribe aquí] |
+| Controles o comparación docente |  Comprobación de la correcta identificación, trazabilidad y realización de las tres técnicas |
+| Límite de lectura indicado para la sesión | Observación macroscópica del crecimiento sin confirmar identidad, movilidad ni metabolismo |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
@@ -207,13 +207,16 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Asa de siembra, hilo de siembra |
+| Instrumental | Asa de siembra, hilo de siembra y gradilla |
 | Equipos | Mechero Bunsen |
 | Reactivos/materiales | Colonia de Bacillus y tres tubos con medio sólido: A y C inclinados; B recto |
 
 | Residuo previsto | Tipo |
 |---|---|
-| No aplica | No aplica |
+| Material desechable contaminado | Biológico |
+| Guantes utilizados | Biológico |
+| Papel o material de limpieza no contaminado | Urbano |
+
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -324,7 +327,8 @@ Para interpretar correctamente los resultados es necesario tener en cuenta el ti
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-[Escribe aquí]
+El objetivo de la práctica se ha alcanzado satisfactoriamente, ya que se han realizado las tres técnicas de siembra en tubos con medio sólido, diferenciando correctamente la estría superficial, la picadura y la combinación de ambas. Los resultados obtenidos muestran crecimiento siguiendo las trayectorias de inoculación, lo que indica que las siembras se han realizado correctamente. Además, se han mantenido las medidas de asepsia, seguridad y trazabilidad durante el procedimiento. Como limitación, los resultados únicamente permiten observar y comparar la distribución del crecimiento, pero no identificar el microorganismo ni determinar sus características metabólicas.
+
 
 ---
 
