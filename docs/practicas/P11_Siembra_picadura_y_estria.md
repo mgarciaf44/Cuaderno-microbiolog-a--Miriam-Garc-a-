@@ -363,13 +363,13 @@ El objetivo de la práctica se ha alcanzado satisfactoriamente, ya que se han re
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P11 |
-| Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
+| Fecha de entrega | 09/12/26 |
+| Enlace o ubicación de las evidencias | Fotografías de los tres tubos antes y después de la siembra, incluidas en el cuaderno de prácticas|
 | Modalidad declarada | Ejecución real supervisada |
 | Procedimiento técnico consultado | [PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
-| Control o referencia utilizada | [Escribe aquí] |
-| Ruta de residuos o cierre de actividad | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Control o referencia utilizada | Comprobación de la identificación, trazabilidad y correcta realización de las tres técnicas de siembra|
+| Ruta de residuos o cierre de actividad | Eliminación del material utilizado en los contenedores correspondientes del centro, limpieza y desinfección del puesto y cierre de los tubos según el procedimiento establecido|
+| Autoevaluación |Entregado|
 
 ---
 
