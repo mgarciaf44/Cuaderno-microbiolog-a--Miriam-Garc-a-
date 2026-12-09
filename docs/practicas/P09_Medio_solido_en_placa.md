@@ -243,7 +243,7 @@ El manejo estéril durante le vertido me ayudará a prevenir contaminaciones y o
 | Componentes, lotes y caducidades relevantes |Producto en polvo, lote 1373 fabricado por byosistems y los componentes son: agar bacteriológico, peptonas de caseína y soja y cloruro de sodio entre otros. Es un producto caducado |
 | Controles | [Ir al punto 9.1] (https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc a-/blob/main/docs/practicas/P09_Medio_solido_en_placa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Resultado | [Ir al apartado 9] ()|
-| Interpretación | [Ir al apartado 12] ()|
+| Interpretación | [Ir al apartado 12] (https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P09_Medio_solido_en_placa.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s)|
 | Incidencias y acciones correctoras | [Ir al apartado 11]()|
 | Ruta de residuos y conservación | Según PNT local. La conservación se realizará en el frigorífico hasta su uso |
 | Estado de entrega |Entregado |
