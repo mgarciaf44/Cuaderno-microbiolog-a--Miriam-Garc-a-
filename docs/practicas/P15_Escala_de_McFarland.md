@@ -23,13 +23,13 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 ### [ALUMNADO · RELLENABLE] Datos de realización
 | Campo | Registro del alumnado |
 | --- | --- |
-| Nombre y apellidos | [Escribe aquí] |
-| Grupo / pareja de trabajo | [Escribe aquí] |
-| Fecha de realización | [dd/mm/aaaa] |
-| Fecha de preparación | [dd/mm/aaaa] |
-| Rol desempeñado | [Cálculos / preparación de disoluciones / distribución en tubos / registro] |
+| Nombre y apellidos |Miriam García Fernández|
+| Grupo / pareja de trabajo | G3, grupo: Ariadna, Paula y Miriam |
+| Fecha de realización |2/12/26|
+| Fecha de preparación | 2/12/26 |
+| Rol desempeñado | Participación en la preparación y registro de la práctica. |
 | Modalidad | Preparación real en el laboratorio docente |
-| Código del lote docente | [Escribe aquí, sin datos personales] |
+| Código del lote docente | |
 ---
 ## 2. Resumen
 En esta práctica prepararás en el laboratorio docente diez patrones de turbidez a partir de cloruro de bario dihidratado y ácido sulfúrico diluido, siguiendo la tabla y los pasos indicados. Calcularás y prepararás las dos disoluciones, distribuirás sus volúmenes en diez tubos y registrarás el gradiente obtenido. Es una práctica real de preparación química: no prepararás ni medirás una suspensión bacteriana. La turbidez resultante es una referencia aproximada y no una concentración medida de microorganismos.
@@ -133,19 +133,24 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | Material biológico utilizado | No se utiliza en esta práctica. |
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 > Nombra un riesgo químico de los reactivos y la medida de control indicada por el profesorado en las FDS y la evaluación de riesgos.
-[Escribe aquí]
+Los reactivos empleados presentan riesgos químicos que deben tenerse en cuenta durante la práctica. El ácido sulfúrico puede provocar quemaduras y el cloruro de bario dihidratado presenta toxicidad. Por ello, es imprescindible consultar las fichas de datos de seguridad (FDS), utilizar los equipos de protección indicados y seguir las instrucciones del profesorado.
+
+Los residuos que contienen bario o ácido deben gestionarse mediante el circuito de residuos químicos establecido por el centro, sin verterlos al desagüe.
+
 ---
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DESPUÉS]
 ### 8.1 Verificación previa
 Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» cuando corresponda. Para los residuos químicos con bario o ácido, sigue la ruta química definida por el centro; no los asignes a otra categoría por defecto.
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental |Diez tubos de ensayo de 15 mL con cierre hermético, gradilla, vasos de precipitados, varilla de vidrio y vidrios de reloj. |
+| Equipos | Balanza, agitador magnético, vórtex, micropipeta y puntas compatibles con los volúmenes de la tabla. |
+| Reactivos/materiales |  Cloruro de bario dihidratado, ácido sulfúrico de concentración inicial conocida y agua destilada. El profesorado comprobará identidad, concentración, cantidad y estado antes de la sesión. |
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
+| Restos de disoluciones con bario | Residuo químico específico, según el circuito del centro. |
+| Restos de disoluciones ácidas | Residuo químico, según las indicaciones del centro. |
+| Material desechable en contacto con los reactivos | Asimilable a urbano pero con alguna condición epecial |
 **Residuo químico:** las disoluciones y los tubos con bario se entregan al recipiente o circuito químico indicado por el centro. No se vierten al desagüe.
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DESPUÉS]
 ### 9.1 Registro de observaciones y cálculos
@@ -153,8 +158,8 @@ Registra los datos de la preparación real realizada. Escribe «No aplica» en c
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) |  |
-| Configuración de equipos (si procede) |  |
-| Características del producto o resultado final |  |
+| Configuración de equipos (si procede) | no es necesario configurar ningún equipo |
+| Características del producto o resultado final | Según lo que echasemos en cada tubo se apreciaba una turbidez u otra|
 ## 10. Evidencias visuales
 ### [ALUMNADO · RELLENABLE]
 Incluye fotografías propias de la sesión real solo si el profesorado autoriza su captura. No incluyas rostros ni datos personales. No generes imágenes para representar etapas que no hayas realizado.
@@ -188,7 +193,7 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 ### [ALUMNADO · RELLENABLE]
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+No se registraron incidencias |  |  | No |  |
 ---
 ## 12. Interpretación técnica
 ### [ALUMNADO · RELLENABLE]
@@ -197,38 +202,52 @@ Redacta una interpretación breve y fundamentada:
 2. Indica si las etiquetas y los volúmenes registrados permiten relacionar cada tubo con su nivel.
 3. Explica qué limitaciones tiene describir visualmente la turbidez y por qué no equivale a una concentración bacteriana.
 4. Señala cualquier desviación o incidencia que impida considerar completa la preparación.
-[Escribe aquí]
+La escala de McFarland permite disponer de diferentes patrones de turbidez que sirven como referencia visual en el ámbito de la microbiología. En esta práctica, los patrones se obtienen mediante la reacción entre las disoluciones de cloruro de bario dihidratado y ácido sulfúrico, que produce una suspensión de sulfato de bario.
+
+El aumento de la proporción de la disolución de cloruro de bario en los diferentes tubos permite obtener distintos niveles de turbidez. Por ello, se espera observar una diferencia progresiva entre los patrones, desde el nivel 0,5 hasta el nivel 9.
+
+Para valorar correctamente el resultado es necesario comprobar que los tubos estén identificados, que los volúmenes registrados correspondan con la tabla y que el aspecto final sea compatible con el gradiente esperado.
+
+La observación visual presenta limitaciones, ya que puede verse afectada por la iluminación, el fondo utilizado y la homogeneidad de las suspensiones. Además, estos patrones son químicos y no contienen bacterias, por lo que no permiten determinar directamente la concentración, viabilidad o pureza de microorganismos.
 > **Recordatorio.** En esta práctica no se preparó un inóculo. La serie obtenida no confirma pureza, viabilidad ni número de microorganismos y no debe describirse como una medición bacteriana.
 ---
 ## 13. Conclusión
 ### [ALUMNADO · RELLENABLE]
 > Valora razonadamente si la preparación y el gradiente obtenido cumplen el objetivo de elaborar la escala. Apoya tu conclusión en cómo se siguió el procedimiento y en el resultado observado; no repitas cálculos, volúmenes ni registros ya anotados.
-[Escribe aquí]
+La práctica P15 permite comprender el fundamento de la escala de McFarland y su utilidad como referencia de turbidez en microbiología. Mediante la preparación de diferentes patrones químicos se relaciona la composición de las mezclas con los distintos grados de turbidez obtenidos.
+
+También permite trabajar competencias importantes del laboratorio clínico, como la realización y comprobación de cálculos, la identificación de tubos, la trazabilidad de los reactivos y la gestión adecuada de residuos químicos.
+
+La valoración final de la práctica depende de que se haya seguido el procedimiento autorizado, de que los patrones estén correctamente identificados y de que el gradiente observado corresponda con el esperado.
 ---
 ## 14. Reflexión profesional
 ### [ALUMNADO · RELLENABLE]
 1. **Procedimiento.** ¿Cómo se prepara la serie de patrones de esta práctica y en qué se diferencia de una dilución seriada usada en una técnica de recuento?
-   [Respuesta]
+La escala de McFarland se organiza mediante diferentes patrones químicos preparados siguiendo una tabla de referencia. Se diferencia de una dilución seriada utilizada en una técnica de recuento porque no parte de una suspensión bacteriana ni busca obtener diferentes concentraciones de microorganismos. Su finalidad es generar una serie de referencias de turbidez.
+
 2. **Interpretación.** ¿Qué información aporta el gradiente de turbidez y qué información no aporta sobre microorganismos?
-   [Respuesta]
+El gradiente permite comparar visualmente diferentes intensidades de turbidez y relacionarlas con los niveles de la escala. Sin embargo, no proporciona información directa sobre el número de bacterias, su viabilidad, su pureza ni su capacidad de crecimiento, ya que los patrones de esta práctica son de origen químico.
+
 3. **Conclusiones.** ¿Por qué es importante que la lista de materiales, las etiquetas y la tabla coincidan en el número de tubos? Explica cómo comprobaste esa correspondencia antes de preparar la serie.
-   [Respuesta]
+Es importante porque permite mantener la trazabilidad y evitar errores de identificación. La correspondencia entre los tubos, las etiquetas y la tabla facilita relacionar cada patrón con su nivel. Antes de preparar la serie, debe comprobarse que están contemplados los diez tubos y que cada uno tiene asignado el nivel correspondiente.
+
+
 4. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
-   [Respuesta]
+  La preparación de disoluciones de ácido sulfúrico puede generar calor y salpicaduras, por lo que requiere medidas de seguridad específicas. Es necesario seguir las FDS y las instrucciones del profesorado, utilizar los EPI establecidos y trabajar bajo supervisión. La manipulación debe realizarse exclusivamente conforme al procedimiento de seguridad autorizado por el centro.
 ---
 ## 15. Trazabilidad y entrega
 ### [ALUMNADO · RELLENABLE]
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P15 |
-| Fecha de entrega | [dd/mm/aaaa] |
+| Fecha de entrega | 02/12/26 |
 | Enlace o ubicación de las evidencias | [Escribe aquí] |
 | Procedimiento aplicado | Procedimiento específico de P15 |
-| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
-| Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
-| Cálculos y fecha de preparación | [Escribe aquí] |
-| Código del lote y niveles preparados | [Escribe aquí] |
-| Incidencias y decisión sobre el producto | [Escribe aquí] |
-| Ruta química de residuos indicada por el centro | [Escribe aquí] |
+| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | |
+| Cloruro de bario dihidratado: identidad, lote y FDS |  |
+| Cálculos y fecha de preparación |  |
+| Código del lote y niveles preparados | |
+| Incidencias y decisión sobre el producto | No ha ocurrido ninguna incidencia  |
+| Ruta química de residuos indicada por el centro |  Circuito de residuos químicos autorizado por el centro. |
 | Autoevaluación | [Logrado / en proceso / necesito revisión] |
 ---
