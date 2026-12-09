@@ -236,35 +236,37 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué verificaste antes de abrir la ampolla y por qué debe comprobarse que el BHI de P07 es adecuado para esa cepa? Si aplicaste B, ¿cómo evitaste contaminar o dispersar el polvo?
 
-   [Respuesta del alumnado]
+Antes de abrir la ampolla se debe comprobar la identificación (cepa que contiene), estado de conservación y que no presente ningún daño. También debemos asegurarnos de que el medio BHI está en correctas condiciones de preparado, esterilización y sin signos de contaminación. Se debe comprobar que el BHI es adecuado para esa cepa porque no todas las bacterias necesitan las mismas condiciones ni los mismos nutrientes para crecer. Para
+evitar contaminar o dispensar el polvo, se trabajó manteniendo las condiciones de asepsia alrededor del mechero Bunsen y utilizando material estéril.
 
 2. **Interpretación:** ¿Qué evidencias permiten valorar crecimiento, viabilidad y pureza, y qué limitación tiene observar solo el aspecto del caldo?
 
-   [Respuesta del alumnado]
+Mediante la aparición de turbidez en el BHI podemos ver si hay crecimiento bacteriano. Para comprobar la viabilidad, es necesario realizar un cultivo posterior y ver si existe crecimiento. La pureza se puede observar mediante las características de las colonias, una tinción de Gram o si fuera necesario, pruebas de identificación. La limitación que tiene
+observar solo el aspecto del caldo es que no permite identificar la identidad del microorganismo ni descartar la presencia de contaminantes.
 
 3. **Conclusiones:** ¿Qué decisión profesional tomarías con el resultado y los controles disponibles: continuar, repetir, detener o escalar? Explica el criterio aplicado.
 
-   [Respuesta del alumnado]
+Se observa un aspecto un tanto turbio, por lo que el siguiente paso sería sembrarlo en un medio sólido para comprobar la pureza y descartar posibles contaminaciones por lo tanto, continuaría
 
 4. **Aprendizaje y transferencia:** ¿Qué principio de trazabilidad o bioseguridad aplicarás cuando trabajes con material conservado, medios de cultivo o resultados de identificación en prácticas posteriores?
 
-   [Respuesta del alumnado]
+Todo el material debe estar correctamente identificado y acompañado de información sobre su origen, fecha de recuperación, responsable...También es fundamental mantener las condiciones de asepsia para evitar contaminaciones. En las prácticas posteriores no se debe usar microorganismos sin comprobar antes su identificación, conservación, esterilidad, controles de calidad y fecha de manipulación.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 28/10/26|
 | UD / RA / CE | `UD3 / RA03-RA04 / CE03.d–CE03.h; CE04.a–CE04.e` |
 | Agrupamiento | Equipo: Ariadna, Paula y Miriam|
 | Modalidad y origen de la evidencia | Práctica real presencial  |
-| Referencia autorizada de protocolo o caso | [Instrucciones técnicas de la CECT para recuperación de cultivos liofilizados](https://www.uv.es/uvweb/coleccion-espanola-cultivos-tipo/es/documentacion/instrucciones-tecnicas-procedimientos/instrucciones-uso-productos-cect-1285953961369.html) |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Ir al punto 12: INterpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
+| Referencia autorizada de protocolo o caso| (https://www.uv.es/uvweb/coleccion-espanola-cultivos-tipo/es/documentacion/instrucciones-tecnicas-procedimientos/instrucciones-uso-productos-cect-1285953961369.html) |
+| Controles | [Se comprobó la identificación y el estado de la ampolla, se verificó que el medio BHI estuviera correctamente preparado y esterilizado y se mantuvieron las condiciones de asepsia. Como evidencia del resultado, se observó turbidez en el tubo de BHI tras la inoculación, lo que indica un posible crecimiento bacteriano. Sin embargo, es necesario realizar un cultivo adicional en medio sólido |
+| Resultado | [Ir al apartado 9.1]() |
+| Interpretación | [Ir al punto 12: Interpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias, medidas y escalado | [Ir a punto 11: Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
-| Ruta de residuos o devolución del material | [Completa] |
+| Ruta de residuos o devolución del material | El material desechable que haya estado en contacto con el microorganismo se tirará en los contenedores específicos de residuos biológicos. La ampolla y el cultivo sobrante se gestionarán según el protocolo establecido por el centro, evitando su eliminación como residuos comunes |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
 ---
