@@ -229,6 +229,14 @@ Registra los datos observados en la ejecución real de los tubos A, B y C. Escri
 
 | Aspecto | Registro del alumnado |
 |---|---|
+## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
+
+### 9.1 Registro de observaciones y cálculos
+
+Registra los datos observados en la ejecución real de los tubos A, B y C. Escribe «No aplica» en cálculos o equipos cuando corresponda; no inventes datos que no estén disponibles.
+
+| Aspecto | Registro del alumnado |
+|---|---|
 | Cálculos (si procede) | No |
 | Configuración de equipos (si procede) | Al utilizar el mechero Bünsen para crear una zona aséptica a la hora de realizar las siembras. Para ello se necesita tener un control y configurar de forma correcta la llama, manipulando con cuidado y según el protocolo seguido por el profesor. |
 | Características del producto o resultado final | A(estría superficial): se traza una estría continua en zigzag ascendente sobre la superficie, sin perforar ni rayar el agar. El crecimiento se observa sobre toda la superficie del medio (medio sólido inclinado en tubo) con forma de estría; B (crecimiento en la trayectoria recta): se introduce el hilo por el centro del agar, siguiendo el eje del tubo y una sola trayectoria recta, se detiene la picadura cerca del fondo, sin atravesar el medio ni tocar el vidrio inferior y se retira el hilo por el mismo trayecto, sin movimientos laterales que ensanchen o desvíen el canal. El crecimiento se observa en línea recta donde se realizó la picadura; C(picadura y superficie estriada): se introduce el hilo en línea recta por el centro de la zona profunda, sin alcanzar ni perforar el vidrio del fondo y se retira el hilo por la misma trayectoria; al llegar a la superficie inclinada se repite la estría de la misma forma que en el tubo A. El crecimiento se observa en la picadura realizada y sobre la superficie en estrías  |
@@ -326,19 +334,21 @@ Para interpretar correctamente los resultados es necesario tener en cuenta el ti
 
 **1. Procedimiento — Integridad de la trayectoria.** Durante la picadura en el tubo B y la zona profunda del tubo C, ¿por qué se debe retirar el hilo exactamente por el mismo canal de entrada, sin perforar el vidrio del fondo ni realizar movimientos laterales?
 
-   [Respuesta]
+
+1. Porque al retirar el hilo por el mismo canal se evita ensanchar o desviar la picadura, manteniendo una trayectoria recta y limpia. También se evita dañar el vidrio del fondo y alterar el medio de cultivo.
+
 
 **2. Interpretación.** Dado que los tubos A, B y C proceden de una misma colonia asignada, ¿cómo deberías interpretar una discrepancia evidente entre ellos (por ejemplo, ausencia total de crecimiento en la estría del tubo A frente a crecimiento abundante en la superficie inclinada del tubo C)?
 
-   [Respuesta]
+2. La discrepancia podría deberse a errores durante la siembra, como una inoculación incorrecta o una contaminación. También habría que comprobar las condiciones de incubación y la manipulación de los tubos antes de sacar conclusiones.
 
 **3. Conclusiones — Evaluación de la destreza motriz y el control del instrumental.** A partir de tu desempeño real al manipular el asa y el hilo recto en los tres tubos, ¿qué evidencia física en el agar (ausencia de desgarros, canal único centrado y profundidad controlada sin tocar el fondo) te permite concluir que has dominado las tres trayectorias mecánicas de inoculación?
 
-   [Respuesta]
+3. El dominio de las técnicas se demuestra cuando la estría es continua, el canal de picadura es único y está centrado, y no se observan desgarros en el agar ni perforaciones en el fondo del tubo.
 
 **4. Aprendizaje y transferencia — Aplicación a medios bioquímicos diferenciales.** La técnica combinada de picadura y estría (tubo C) es la base de medios como el agar TSI o KIA. ¿Cómo te ayudará el dominio de esta doble trayectoria a evitar falsos positivos o lecturas erróneas cuando evalúes fermentaciones o producción de gases en el futuro?
 
-   [Respuesta]
+4. Dominar ambas técnicas permite realizar correctamente la inoculación de medios como TSI o KIA, evitando errores en la distribución del inóculo que puedan provocar interpretaciones incorrectas de las fermentaciones o de la producción de gases.
 
 ---
 
