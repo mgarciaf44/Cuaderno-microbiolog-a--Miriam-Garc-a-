@@ -154,7 +154,7 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 - **Pie de foto:** [Qué se observa: EPI, puesto desinfectado, placa etiquetada o material dispuesto]
 - **Control de seguridad o trazabilidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Autoría:** Propia
 
 ### Imagen 2 — Patrón de siembra
 
@@ -162,7 +162,7 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 - **Pie de foto:** [Qué se observa durante la estría]
 - **Decisión técnica asociada:** [Completa]
-- **Origen de la imagen:** [Ejecución propia supervisada; indica quién la tomó]
+- **Origen de la imagen:** Propia
 
 ### Imagen 3 — Lectura macroscópica
 
@@ -170,7 +170,7 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 - **Pie de foto:** [Patrón, aspecto general o resultado que se interpreta]
 - **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita la conclusión]
-- **Autoría y origen:** [Completa]
+- **Autoría y origen:** Propia
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
