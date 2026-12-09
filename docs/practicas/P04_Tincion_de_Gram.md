@@ -177,7 +177,7 @@ Las habilidades más importantes son la preparación de un frotis fino y homogé
 | Controles |  |
 | Resultado | [Ir al apartado 9.1]() |
 | Interpretación | [Ir al apartado 12](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P04_Tincion_de_Gram.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
-| Incidencias y acciones correctoras | [Ir al apartado 11]() |
+| Incidencias y acciones correctoras | [Ir al apartado 11](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P04_Tincion_de_Gram.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos aplicada |  Eliminación de los residuos químicos, biológicos y de vidrio según las indicaciones del centro. Limpieza y desinfección del puesto |
 | Estado de entrega | Entregado |
 ---
