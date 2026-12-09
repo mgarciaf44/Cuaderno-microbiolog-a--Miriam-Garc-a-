@@ -279,7 +279,7 @@ Mejoraría la preparación de la muestra. Esto también sería útil en las téc
 | Modalidad y origen de la muestra o evidencia | Ejecución real autorizada |
 | Materiales o lotes relevantes | No aplica] |
 | Controles | [Ir al apartado 9.1](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P02_Observacion_en_fresco.md#91-comprobaci%C3%B3n-de-calidad-de-la-preparaci%C3%B3n)|
-| Resultado | [Ir al apartado 9.3]()|
+| Resultado | [Ir al apartado 9.3](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P02_Observacion_en_fresco.md#93-resultado-principal)|
 | Interpretación | [Ir al apartado 12]() |
 | Incidencias y acciones correctoras | [Ir al apartado 11]() |
 | Ruta de residuos aplicada |Cada residuo se ha desechado a su contenedor correspondiente siguiendo el protocolo del centro|
