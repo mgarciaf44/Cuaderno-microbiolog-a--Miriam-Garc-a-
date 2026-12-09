@@ -30,8 +30,8 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | --- | --- |
 | Nombre y apellidos |Miriam García Fernández |
 | Grupo / pareja de trabajo | G3, Individual |
-| Fecha de realización |18/10/26 |
-| Fecha de lectura o revisión | [dd/mm/aaaa] |
+| Fecha de realización |18/11/26 |
+| Fecha de lectura o revisión | 24/11/26 |
 | Rol desempeñado | Operadora: realizo las siembras |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
 | Cultivo previo y colonia asignada | Bacillus|
