@@ -265,14 +265,15 @@ Primero calcularía el volumen necesario:
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
 | Agrupamiento | Equipo: Paula y Ariadna |
-| Medio, dosis y preparación | [BHI: fabricante/referencia, dosis de etiqueta, masa calculada/pesada y preparación de 50 mL] |
-| Dispensación y esterilización | [Seis tubos: volumen dispensado, identificación, ciclo y controles; indica incidencias y modalidad] |
-| Componentes, lotes y caducidades relevantes | [Completa] |
+| Medio, dosis y preparación | BHI: fabricado por laboratorios Conda, la masa pesada es de
+1,85g, y la preparación es de 50 mL |
+| Dispensación y esterilización | Seis tubos: con 8mL de medio BHI cada uno. Hemos usado el programa 04, a 121ºC durante 15 minutos|
+| Componentes, lotes y caducidades relevantes | Es una infusión Cerebro-Corazón, el lotees: 608301 y la fecha de caducidad es 2020/08, por lo que está caducado |
 | Controles | [Ir al punto 9.1: Registro de observaciones y cálculos](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P07_Medio_liquido.md#91-registro-de-observaciones-y-c%C3%A1lculos)|
 | Resultado | [Ir al punto 9:Observaciones y resultados](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P07_Medio_liquido.md#9-observaciones-y-resultados-alumnado--rellenable--durante)|
 | Interpretación | [Ir al punto 12:Interpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P07_Medio_liquido.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s)|
 | Incidencias y acciones correctoras | [Ir al punto 11:Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P07_Medio_liquido.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
-| Ruta de residuos y conservación | [Completa] |
+| Ruta de residuos y conservación | Los residuos generados se pueden depositar en el contenedor asimilable a residuos urbanos ya que no tiene ningún riesgo y la conservación del medio se realiza en el frigorífico |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
 ---
