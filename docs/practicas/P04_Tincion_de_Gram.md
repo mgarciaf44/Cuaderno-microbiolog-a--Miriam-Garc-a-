@@ -104,33 +104,33 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 ### Imagen 1 — Colonia didáctica asignada
 **Archivo previsto:** `../assets/P04/colonia_didactica_asignada_01.jpg`
 ![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
-**Pie de foto técnico:** [Describe la colonia y añade su código docente, sin datos sensibles.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja / material docente autorizado]
+**Pie de foto técnico:** Crecimiento de bacillus
+**Autoría y procedencia:** Compartida con el equipo
 ### Imagen 2 — Preparación del frotis
 **Archivo previsto:** `../assets/P04/preparacion_frotis_desde_colonia_02.jpg`
 ![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
-**Pie de foto técnico:** [Describe la preparación real del frotis y el paso de fijación aplicado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Preparamos el frotis con el asa de siembra, extendiéndolo correctamente
+**Autoría y procedencia:** Compartida con el equipo
 ### Imagen 3 — Aplicación de colorantes y mordiente
 **Archivo previsto:** `../assets/P04/aplicacion_colorante_y_lugol_03.jpg`
 ![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
-**Pie de foto técnico:** [Describe la fase de tinción que realmente se observa.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Adición del colorante y mordiente (primeros pasos)
+**Autoría y procedencia:** Compartida con el equipo
 ### Imagen 4 — Decoloración y contraste
 **Archivo previsto:** `../assets/P04/decoloracion_y_safranina_04.jpg`
 ![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
-**Pie de foto técnico:** [Describe la decoloración y/o el contraste sin anticipar el resultado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se realizan los ultimos pasos de la tinción de gram
+**Autoría y procedencia:** Compartida con el equipo
 ### Imagen 5 — Campo microscópico de la preparación teñida a 40x
 **Archivo previsto:** `../assets/P04/campo_microscopico_40x_05.jpg`
 ![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
-**Pie de foto técnico:** [Describe el campo y registra el objetivo y el aumento observado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Observación de la preparación a 40x
+**Autoría y procedencia:** Compartida con el equipo
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 **Archivo previsto:** `../assets/P04/campo_microscopico_100x_06.jpg`
 ![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
-**Pie de foto técnico:** [Describe el campo y registra el objetivo, el aumento y si utilizaste aceite de inmersión.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Obsevación de bacillus a 100x, se observan perfectamente las estructuras
+**Autoría y procedencia:** Compartida con el equipo
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
