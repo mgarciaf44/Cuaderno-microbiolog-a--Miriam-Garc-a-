@@ -275,15 +275,15 @@ Mejoraría la preparación de la muestra. Esto también sería útil en las téc
 | Identificador de práctica | `P02` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD2 / RA02 / CE02.a, CE02.c, CE02.f, CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
-| Materiales o lotes relevantes | [Completa o escribe “No aplicaba”] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9.3] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual |
+| Modalidad y origen de la muestra o evidencia | Ejecución real autorizada |
+| Materiales o lotes relevantes | No aplica] |
+| Controles | [Ir al apartado 9.1]()|
+| Resultado | [Ir al apartado 9.3]()|
+| Interpretación | [Ir al apartado 12]() |
+| Incidencias y acciones correctoras | [Ir al apartado 11]() |
+| Ruta de residuos aplicada |Cada residuo se ha desechado a su contenedor correspondiente siguiendo el protocolo del centro|
+| Estado de entrega |Entregada |
 
 ---
 
