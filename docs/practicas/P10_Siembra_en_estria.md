@@ -106,12 +106,11 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha de ejecución:** 04/10/2026
-- **Fecha de lectura, si procede:** [dd/mm/aaaa / pendiente / no aplicaba]
-- **Grupo:** G3
+- **Fecha de lectura, si procede:** 06/10/26
 - **Pareja de trabajo, si procede:** Trabajo en grupo: Ariadna, Paula y Miriam 
 - **Rol o tarea principal que realizaste:** Realizar el desembalaje de las placas y realizar la siembra
 - **Modalidad realmente realizada:** Ejecución real supervisada
-- **Código autorizado del cultivo de trabajo de P08 y de la placa:** [Completa sin incluir datos sensibles]
+- **Código autorizado del cultivo de trabajo de P08 y de la placa:** Placa de G3
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -128,6 +127,10 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 | Residuo previsto | Tipo |
 |---|---|
 | Guantes| Biológico (si ha entrado en contacto con el cultivo) si no es así es asimilable a lo urbano |
+| Placa sembrada tras la lectura | Biológico |
+| Tubo con cultivo sobrante de P08 | Biológico |
+| Papel de limpieza o desinfección del puesto | Biológico |
+
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -212,17 +215,17 @@ Uno de los errores más importantes que destacaría sería hacer demasiada presi
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P10` |
-| Fecha de ejecución / lectura | [Completa] |
+| Fecha de ejecución / lectura | Ejecución: 4/06/2026 Lectura: 06/11/2026|
 | UD / RA / CE | `UD3 / RA04 / CE04.a–CE04.e` |
 | Agrupamiento | Grupo: Ariadna, Paula y Miriam |
-| Modalidad y origen del material o evidencia | [Completa] |
+| Modalidad y origen del material o evidencia |medio P08 |
 | Placa, medio y referencia autorizada | Placa con medio sólido (agar nutritivo) y medio de cultivo de la P08 |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Ir al apartado 9.1:Registro de observaciones y cálculo](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P10_Siembra_en_estria.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al apartado 12: Interpretación técnica](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P10_Siembra_en_estria.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias, medidas y escalado | [Ir al apartado 11: Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P10_Siembra_en_estria.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante-y-despu%C3%A9s)|
 | Ruta de residuos y estado final de la placa | Los residuos contaminados se recogieron en un recipiente adecuado, se separaron según su tipo y se eliminaron siguiendo el protocolo de bioseguridad del laboratorio. |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado|
 
 ## 16. Fuentes técnicas y documentales
 
