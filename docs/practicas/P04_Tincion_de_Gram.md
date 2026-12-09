@@ -138,33 +138,46 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
 
+La preparación se realizó a partir de una colonia del género *Bacillus*. Estas bacterias presentan habitualmente una morfología bacilar, con forma de bastón, y suelen clasificarse como Gram positivas debido a las características de su pared celular, que permite retener el colorante primario.
+
+Para interpretar correctamente el resultado es necesario comprobar que las bacterias presentan una coloración violácea o azulada compatible con una reacción Gram positiva y que los controles utilizados ofrecen la respuesta esperada. También debe valorarse la calidad del frotis y que la decoloración se haya realizado correctamente.
+
+Una decoloración excesiva puede provocar que bacterias Gram positivas pierdan parte del colorante primario y aparezcan incorrectamente como Gram negativas. Por el contrario, una decoloración insuficiente puede hacer que bacterias Gram negativas conserven el colorante primario y produzcan una interpretación errónea.
+
+La tinción de Gram permite orientar la clasificación bacteriana y observar su morfología, pero no permite identificar de forma definitiva la especie de *Bacillus* ni determinar todas sus características metabólicas. Para ello serían necesarias pruebas microbiológicas y bioquímicas complementarias
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 Valora razonadamente en qué medida el procedimiento aplicado y el resultado obtenido permitieron alcanzar el objetivo de realizar una tinción de Gram interpretable. Apoya la valoración en tus evidencias e indica una limitación relevante.
-[Escribe aquí tu conclusión.]
+El objetivo de la práctica se ha cumplido mediante la preparación de un frotis bacteriano y la realización de una tinción de Gram a partir de una colonia del género *Bacillus*. Se han trabajado las diferentes fases de la tinción y la observación microscópica, utilizando los aumentos correspondientes hasta llegar al objetivo de 100× con aceite de inmersión.
+
+Esta práctica permite comprender la importancia de la tinción de Gram para diferenciar bacterias según su reacción tintorial y estudiar su morfología. En el caso de *Bacillus*, se espera habitualmente una reacción Gram positiva y una morfología bacilar. Sin embargo, la clasificación final debe confirmarse mediante la observación de la preparación y los controles correspondientes.
+
+Como limitación, esta técnica no permite identificar por sí sola la especie bacteriana ni conocer todas sus propiedades, por lo que sería necesario complementarla con otras pruebas microbiológicas.
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
 **1. Procedimiento:** ¿Qué paso de la secuencia de Gram consideras más determinante para no alterar la reacción tintorial y cómo verificaste que se controló adecuadamente?
-   [Respuesta del alumnado]
+El paso más determinante es la decoloración, porque permite diferenciar las bacterias Gram positivas de las Gram negativas. Si se realiza de forma excesiva o insuficiente puede modificar el resultado de la tinción. Para evitar errores es importante respetar las indicaciones del kit y comprobar la reacción mediante los controles correspondientes.
+
 **2. Interpretación — Sobre la edad del cultivo:** ¿De qué manera la edad o el estado fisiológico de la colonia empleada puede modificar la respuesta tintorial esperada en bacterias Gram positivas?
-   [Respuesta del alumnado]
+La edad del cultivo puede influir en la reacción tintorial. En cultivos envejecidos, algunas bacterias Gram positivas pueden perder parcialmente su capacidad para retener el colorante primario y presentar una reacción Gram variable. Por este motivo, es importante tener en cuenta el estado del cultivo al interpretar los resultados
 **3. Conclusiones — Sobre el alcance diagnóstico:** Más allá de orientar el grupo tintorial y la morfología, ¿qué información crítica sobre la cepa no puede obtenerse mediante esta técnica y qué pruebas posteriores requeriría?
-   [Respuesta del alumnado]
+La tinción de Gram no permite identificar de manera definitiva la especie bacteriana ni determinar sus características metabólicas, capacidad de producir determinadas enzimas o sensibilidad a los antimicrobianos. Para obtener esta información serían necesarias pruebas bioquímicas, técnicas de identificación microbiológica y, cuando corresponda, pruebas de sensibilidad antimicrobiana.
 **4. Aprendizaje y transferencia — Sobre otras técnicas:** De las habilidades desarrolladas al preparar el frotis y controlar tiempos críticos en Gram, ¿cuáles consideras directamente transferibles a otras tinciones diferenciales (como Ziehl-Neelsen)?
-   [Respuesta del alumnado]
+Las habilidades más importantes son la preparación de un frotis fino y homogéneo, la correcta fijación de la muestra, el manejo del portaobjetos y el respeto de los tiempos de actuación de los reactivos. Estas habilidades también son necesarias en otras tinciones diferenciales, como Ziehl-Neelsen, aunque cada técnica utiliza reactivos y condiciones específicas.
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 25/11/26 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Kit, reactivos y lotes o referencias | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento |Grupal: Ariadna, Paula y Miriam |
+| Modalidad y origen del material o evidencia |  Ejecución real con colonia autorizada del género *Bacillus*, procedente del cultivo docente previo. Ejecución real con colonia autorizada del género *Bacillus*, procedente del cultivo docente previo. |
+| Kit, reactivos y lotes o referencias | Kit de Gram del laboratorio docente. Marca, referencia y lote no identificados. |
+| Controles |  |
+| Resultado | [Ir al apartado 9.1]() |
+| Interpretación | [Ir al apartado 12]() |
+| Incidencias y acciones correctoras | [Ir al apartado 11]() |
+| Ruta de residuos aplicada |  Eliminación de los residuos químicos, biológicos y de vidrio según las indicaciones del centro. Limpieza y desinfección del puesto |
+| Estado de entrega | Entregado |
 ---
