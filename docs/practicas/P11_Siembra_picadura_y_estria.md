@@ -252,9 +252,9 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 1 — Cultivo o colonias que se van a sembrar
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la colonia asignada, sin datos sensibles.]<br>
-**Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Evidencia:** ![Cultivo inicial de Bacillus](imagenes/P11/P11_01_Cultivo_inicial.jpg)
+**Pie de foto técnico:** Cultivo docente previo de Bacillus del que se seleccionó la colonia para realizar las tres siembras.
+**Autoría y procedencia:** Compartida con el grupo
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
