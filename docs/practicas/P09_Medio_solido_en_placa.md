@@ -236,7 +236,7 @@ El manejo estéril durante le vertido me ayudará a prevenir contaminaciones y o
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P09` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 14/10/26|
 | UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
 | Agrupamiento | Equipo |
 | Medio, fórmula, volumen y número de placas | Agar nutritivo comercial en polvo; el fabricante es byosistem y la dosis según la etiqueta es de 23 gramos por litros: 125 mL, el objetivo; el número real de placas es 6 |
