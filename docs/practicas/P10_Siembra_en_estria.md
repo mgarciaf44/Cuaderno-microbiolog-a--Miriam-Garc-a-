@@ -105,8 +105,8 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Miriam García Fernández
-- **Fecha de ejecución:** 04/10/2026
-- **Fecha de lectura, si procede:** 06/10/26
+- **Fecha de ejecución:** 04/11/2026
+- **Fecha de lectura, si procede:** 06/11/26
 - **Pareja de trabajo, si procede:** Trabajo en grupo: Ariadna, Paula y Miriam 
 - **Rol o tarea principal que realizaste:** Realizar el desembalaje de las placas y realizar la siembra
 - **Modalidad realmente realizada:** Ejecución real supervisada
