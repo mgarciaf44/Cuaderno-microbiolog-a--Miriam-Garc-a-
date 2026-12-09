@@ -70,30 +70,35 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha real de realización:** 25/11/2026
 - **Grupo:** G3
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
+- **Pareja de trabajo, si procede:** Ariadna, Paula y Miriam
+- **Rol o tarea principal que realizaste:** Realizar frotis y tinción
 - **Modalidad realmente realizada:** Ejecución real con colonia autorizada
-- **Código de cepa y colonia asignada:** [Registra el código docente, medio/origen conocido y fecha de lectura; no inventes datos]
-- **Kit de Gram utilizado:** [Fabricante o referencia, lote y caducidad disponibles]
+- **Código de cepa y colonia asignada:** Bacillus
+- **Kit de Gram utilizado:** No identificado
+
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 ### 8.1 Verificación previa
 Enumera los materiales y equipos previstos para teñir colonias autorizadas. Incluye por separado los líquidos con reactivos, el material contaminado y el vidrio; clasifica cada residuo según el circuito confirmado por el centro.
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta u otro] |
-| Equipos | [Microscopio y objetivo; mechero Bunsen solo si está autorizado] |
-| Reactivos/materiales | [Colonia y código docente, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos] |
+| Instrumental | Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador y cubeta |
+| Equipos | Microscopio con objetivos y mehero Bunsen |
+| Reactivos/materiales | Colonia de Bacillus de la siembra realizada el día, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos|
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Residuos químicos del kit de la tinción de Gram | Residuos químicos |
+| Papel de filtro | Urbanos |
+| Papel absorbente | Urbanos |
+
+
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 ### 9.1 Registro de observaciones y cálculos
 Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia codificadas, kit empleado, tiempos y parámetros autorizados, configuración microscópica, controles, reacción, morfología y limitaciones. No completes datos no disponibles.
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [No previstos para la tinción; escribe «No aplica» salvo que las condiciones autorizadas requieran alguno] |
-| Configuración de equipos (si procede) | [Microscopio, objetivos usados, aceite de inmersión si procede y ajustes relevantes] |
-| Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
+| Cálculos (si procede) | No procede |
+| Configuración de equipos (si procede) |  Microscópio óptico de campo claro. Observación comenzando por el menos aumento y terminando en el objetivo 100x con aceite de inmersión |
+| Características del producto o resultado final | Bacillus |
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 > Añade entre cinco y ocho imágenes propias de las fases realizadas y autorizadas. No incluyas rostros, datos personales ni etiquetas sensibles. Si alguna imagen procede de material docente o de una alternativa, identifica su origen y no la presentes como ejecución propia.
 ### Imagen 1 — Colonia didáctica asignada
@@ -129,10 +134,11 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | |  |No |
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
-[Escribe aquí tu interpretación técnica.]
+
+
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 Valora razonadamente en qué medida el procedimiento aplicado y el resultado obtenido permitieron alcanzar el objetivo de realizar una tinción de Gram interpretable. Apoya la valoración en tus evidencias e indica una limitación relevante.
 [Escribe aquí tu conclusión.]
