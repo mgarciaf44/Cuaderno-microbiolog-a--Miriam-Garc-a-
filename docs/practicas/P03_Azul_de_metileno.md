@@ -313,7 +313,7 @@ centrifugación puede alterar las estructuras y no permite valorar su movilidad 
 | Agrupamiento |Individual |
 | Modalidad y origen de la muestra o evidencia |Tinción directa de una muestra de agua estancada, sin centrifugación. |
 | Reactivo y lote o referencia | Azul de metileno |
-| Controles | [Ir al apartado 9.1]() |
+| Controles | [Ir al apartado 9.1](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P03_Azul_de_metileno.md#91-comprobaci%C3%B3n-de-calidad) |
 | Resultado | [Ir al apartado 10]() |
 | Interpretación | [Ir al apartado 13]() |
 | Incidencias y acciones correctoras | [Ir al apartado 12]() |
