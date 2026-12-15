@@ -175,19 +175,21 @@ Antes de realizar la observación, se esperaba que la tinción con azul de metil
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Reactivo correctamente identificado y apto para uso | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Preparación sin burbujas o artefactos limitantes | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Contraste suficiente para la observación | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Gestión correcta de residuos y limpieza | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Reactivo correctamente identificado y apto para uso | Se utilizó azul de metileno para teñir la muestra. | Parcialmente | Se conoce el nombre del colorante, pero no se dispone del loteni de la concentración exacta. |
+| Preparación sin burbujas o artefactos limitantes | Se preparó la muestra sobre un portaobjetos con cubreobjetos. | Sí | Las burbujas pueden interferir en la visualización microscópica. |
+| Contraste suficiente para la observación | El azul de metileno permitió aumentar el contraste de la preparación. | Sí | La tinción facilita distinguir algunas estructuras de la muestra.|
+| Enfoque e iluminación adecuados | Se utilizó el microscopio óptico con objetivos de 4×,10× y 40×. | Sí | La observación con diferentes aumentos permitió examinar la preparación
+progresivamente.|
+| Gestión correcta de residuos y limpieza | Se tuvo en cuenta la separación de los residuosde muestra, colorante y material de vidrio. | Sí | La eliminación definitiva debe seguir elcircuito establecido por el centro. |
 
 ### 9.2 Registro de hallazgos
 
 | Campo o elemento observado | Aspecto tras la tinción | ¿Qué detalle permite apreciar? | Limitación o duda |
 |---|---|---|---|
-| [Observación 1] | [Completa] | [Completa] | [Completa] |
-| [Observación 2] | [Completa] | [Completa] | [Completa] |
-| [Observación 3] | [Completa] | [Completa] | [Completa] |
+| Observación 1 | Estructuras unicelulares de pequeño tamaño y forma ovalada. | Azulada. | Posibles microorganismos presentes en el agua estancada. |
+| Observación 2 | Partículas de diferentes tamaños y formas. | Azul claro o transparente. | Material en suspensión procedente de la muestra. |
+| Observación 3 | Pequeñas estructuras de aspecto granular, agrupadas y dispersas. | Azulada. | Posible materia orgánica presente en el agua. |
+| Observación 4 | Elementos distribuidos de forma irregular por el campo microscópico. | Variable. | Distribución heterogénea de los elementos de la muestra.|
 
 ## 10. Comparación con la observación en fresco [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
