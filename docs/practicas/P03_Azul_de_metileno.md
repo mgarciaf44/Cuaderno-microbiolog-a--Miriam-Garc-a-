@@ -316,7 +316,7 @@ centrifugación puede alterar las estructuras y no permite valorar su movilidad 
 | Controles | [Ir al apartado 9.1](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P03_Azul_de_metileno.md#91-comprobaci%C3%B3n-de-calidad) |
 | Resultado | [Ir al apartado 10](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P03_Azul_de_metileno.md#10-comparaci%C3%B3n-con-la-observaci%C3%B3n-en-fresco-alumnado--rellenable--durante-y-despu%C3%A9s) |
 | Interpretación | [Ir al apartado 13](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P03_Azul_de_metileno.md#13-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
-| Incidencias y acciones correctoras | [Ir al apartado 12]() |
+| Incidencias y acciones correctoras | [Ir al apartado 12](https://github.com/mgarciaf44/Cuaderno-microbiolog-a--Miriam-Garc-a-/blob/main/docs/practicas/P03_Azul_de_metileno.md#12-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos aplicada | Según el circuito del centro para residuos de muestra, colorante y material de vidrio |
 | Estado de entrega | Entregado |
 
