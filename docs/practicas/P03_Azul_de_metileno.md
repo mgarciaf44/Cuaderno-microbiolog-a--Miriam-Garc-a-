@@ -178,8 +178,7 @@ Antes de realizar la observación, se esperaba que la tinción con azul de metil
 | Reactivo correctamente identificado y apto para uso | Se utilizó azul de metileno para teñir la muestra. | Parcialmente | Se conoce el nombre del colorante, pero no se dispone del loteni de la concentración exacta. |
 | Preparación sin burbujas o artefactos limitantes | Se preparó la muestra sobre un portaobjetos con cubreobjetos. | Sí | Las burbujas pueden interferir en la visualización microscópica. |
 | Contraste suficiente para la observación | El azul de metileno permitió aumentar el contraste de la preparación. | Sí | La tinción facilita distinguir algunas estructuras de la muestra.|
-| Enfoque e iluminación adecuados | Se utilizó el microscopio óptico con objetivos de 4×,10× y 40×. | Sí | La observación con diferentes aumentos permitió examinar la preparación
-progresivamente.|
+| Enfoque e iluminación adecuados | Se utilizó el microscopio óptico con objetivos de 4×,10× y 40×. | Sí | La observación con diferentes aumentos permitió examinar la preparación progresivamente.|
 | Gestión correcta de residuos y limpieza | Se tuvo en cuenta la separación de los residuosde muestra, colorante y material de vidrio. | Sí | La eliminación definitiva debe seguir elcircuito establecido por el centro. |
 
 ### 9.2 Registro de hallazgos
@@ -195,17 +194,18 @@ progresivamente.|
 
 | Aspecto comparado | P02 — Observación de agua estancada mediante preparación en fresco | P03 — Tinción vital directa / preparación concentrada teñida | Interpretación de la diferencia |
 |---|---|---|---|
-| Contraste | [Completa] | [Completa] | [Completa] |
-| Morfología o detalles visibles | [Completa] | [Completa] | [Completa] |
-| Movimiento observado (solo modalidad sin centrifugación) | [Completa] | [Completa] | [Completa] |
-| Facilidad de observación | [Completa] | [Completa] | [Completa] |
-| Limitaciones | [Completa] | [Completa] | [Completa] |
+| Contraste | Menor contraste, ya que la muestra no estaba teñida.| Mayor contraste debido al color azul. | El azul de metileno facilita diferenciar algunas estructuras del fondo. |
+| Morfología o detalles visibles | Se pueden observar formas generales y elementos presentes en la muestra. | Se distinguen mejor algunos contornos y estructuras. | La tinción puede facilitar la descripción morfológica.|
+| Movimiento observado (solo modalidad sin centrifugación) | Puede apreciarse movimiento si existen organismos móviles en la preparación. | El colorante puede alterar el comportamiento de los organismos. | La movilidad debe valorarse principalmente en la preparación fresca y sin teñir. |
+| Facilidad de observación | Algunos elementos pueden resultar difíciles de distinguir por su escaso contraste. | La coloración facilita localizar determinadas estructuras.| La tinción mejora el contraste, aunque puede introducir artefactos.|
+| Limitaciones | El bajo contraste dificulta la observación de algunos detalles. | El colorante puede modificar el aspecto de las estructuras y generar precipitados. |Ninguna de las dos técnicas permite identificar por sí sola todos los microorganismos.|
 
 ### Resultado principal
 
 Resume qué aportó la tinción a la observación y qué información debe interpretarse con cautela. Indica expresamente si el resultado procede de una ejecución propia, una preparación docente o material audiovisual.
 
-[Escribe aquí el resultado principal.]
+ La tinción con azul de metileno permitió aumentar el contraste de la muestra de agua estancada y facilitó la observación de algunos elementos microscópicos. En comparación con la preparación en fresco de P02, la preparación teñida permitió distinguir mejor determinados contornos y estructuras. Sin embargo, el colorante puede modificar el aspecto
+de los microorganismos y generar artefactos
 
 ## 11. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -264,27 +264,29 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias |  |  | No|
 
 ## 13. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción directa con azul de metileno permitió aumentar el contraste de la muestra de agua estancada y facilitar la observación de los elementos microscópicos. Se observan estructuras ovaladas, partículas en suspensión y elementos granulares. La comparación con la preparación en fresco de P02 permite comprobar que la tinción facilita la visualizaciónde algunos contornos que pueden resultar difíciles de distinguir cuando la muestra no está teñida. Sin embargo, el azul de metileno puede producir precipitados que pueden confundirse con material biológico. Es importante tener en cuenta que la observación de una estructura no significa que se pueda identificar el microorganismo. Para identificarla serían necesarias otras técnicas complementarias.
+Por tanto, la tinción ha sido útil para mejorar el contraste y describir los elementos presentes en la muestra, pero presenta desventajas que deben tenerse en cuenta al interpretar los resultados
 
 ## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y comparar la tinción vital directa con azul de metileno. Si realizaste la ruta centrifugada, describe por separado la preparación concentrada y teñida, y menciona sus límites. Sustenta tu conclusión con evidencias concretas.
 
-[Escribe aquí tu conclusión.]
-
+En esta práctica se realizó una tinción directa con azul de metileno de una muestra de agua estancada y se observó posteriormente con un microscopio óptico, utilizando los objetivos de 4×, 10× y 40×. Se cumplió el objetivo de conocer la utilidad del azul de metileno como colorante para aumentar el contraste de una preparación microscópica. La tinción permitió
+distinguir algunos elementos y describir sus características. Además, la comparación con la observación en fresco de P02 permitió comprender las diferencias entre ambas técnicas y reconocer sus ventajas y limitaciones.
 ## 15. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
 
 1. **Procedimiento:** Al preparar o recibir la solución de azul de metileno al 0,5 % p/v, ¿qué comprobaste sobre la pesada, el volumen final de 100 mL, la etiqueta y la FDS? Si no la preparaste, indica quién proporcionó la solución y qué verificaste antes de usarla.
 
-   [Respuesta del alumnado]
+Para realizar la tinción se utilizó azul de metileno como colorante. Antes de manipularlo es importante comprobar que el reactivo esté correctamente identificado, que se encuentre en buen estado y que su ficha de datos de seguridad esté disponible, además de comprobar los pictogramas. La concentración exacta y el lote deben verificarse en el etiquetado del
+producto. En esta práctica no se dispone de datos que permitan confirmar la pesada de 0,50 g ni la preparación de un volumen final de 100 mL, por lo que no se puede afirmar que se preparara la solución al 0,5 % p/v
 
 2. **Interpretación:** Compara los campos teñidos directo y tras centrifugación (imágenes 3 y 5), si realizaste ambas modalidades. ¿Qué diferencias de contraste o morfología observaste? Contrástalas con el anexo sin convertir la semejanza en una identificación confirmada; no infieras movilidad ni viabilidad tras centrifugar.
 
@@ -292,11 +294,14 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 3. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
-   [Respuesta del alumnado]
-
+En esta práctica únicamente se realizó la tinción directa, sin centrifugación, por lo que no se dispone de una segunda preparación para comparar. La tinción directa permitió aumentar el contraste de la muestra y distinguir mejor algunos contornos y estructuras. La centrifugación
+habría permitido concentrar determinados elementos de la muestra, pero también podría alterar o destruir estructuras sensibles. Por este motivo, una preparación centrifugada no debe utilizarse para valorar la movilidad ni la viabilidad de los microorganismos.
 4. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
-   [Respuesta del alumnado]
+Elegiría la observación sin tinción y sin centrifugar cuando el objetivo sea estudiar la muestra fresca y valorar si existen microorganismos móviles. La preparación sin tinción y centrifugada podría utilizarse cuando se necesite concentrar determinados elementos para facilitar su localización, siempre que el procedimiento esté autorizado.
+La tinción directa sin centrifugación, como la realizada en esta práctica, es útil cuando se busca aumentar el contraste y observar mejor determinadas estructuras. Por último, la preparación teñida y centrifugada podría utilizarse para estudiar una muestra concentrada y mejorar la visualización de algunos elementos, siempre teniendo en cuenta que la
+centrifugación puede alterar las estructuras y no permite valorar su movilidad ni su viabilidad.
+
 
 ## 16. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -305,15 +310,15 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Identificador de práctica | `P03` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
-| Reactivo y lote o referencia | [Completa] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 10] |
-| Interpretación | [Resume o enlaza al apartado 13] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 12] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento |Individual |
+| Modalidad y origen de la muestra o evidencia |Tinción directa de una muestra de agua estancada, sin centrifugación. |
+| Reactivo y lote o referencia | Azul de metileno |
+| Controles | [Ir al apartado 9.1]() |
+| Resultado | [Ir al apartado 10]() |
+| Interpretación | [Ir al apartado 13]() |
+| Incidencias y acciones correctoras | [Ir al apartado 12]() |
+| Ruta de residuos aplicada | Según el circuito del centro para residuos de muestra, colorante y material de vidrio |
+| Estado de entrega | Entregado |
 
 ## Referencia técnica
 
